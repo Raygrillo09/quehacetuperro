@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lo que de verdad le gusta a tu perro · ¿Qué hace tu perro?</title>
+<meta name="description" content="Los productos para perros de nuestros vídeos: juguetes, camas y cosas que de verdad les gustan. Elegidos por el canal ¿Qué hace tu perro?">
+<meta property="og:title" content="Lo que de verdad le gusta a tu perro 🐶">
+<meta property="og:description" content="Los productos de nuestros vídeos, en un solo sitio.">
+<meta property="og:image" content="img/portada.jpg">
+<link rel="icon" href="img/favicon.png">
+<style>
+:root{--azul:#3f78ab;--azul-osc:#2c5a85;--amarillo:#ffd23f;--crema:#fff8ec;--tinta:#2a2320;--suave:#6f625a;--rojo:#e0393e}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--crema);color:var(--tinta);line-height:1.5}
+a{color:inherit}
+header{background:var(--azul);color:#fff;padding:28px 18px 34px;text-align:center}
+.logo{width:92px;height:92px;border-radius:50%;border:4px solid var(--amarillo);background:#fff;object-fit:cover}
+.marca{font-weight:900;font-size:15px;letter-spacing:.5px;color:var(--amarillo);margin-top:8px;text-transform:uppercase}
+h1{font-size:clamp(28px,7vw,44px);line-height:1.1;margin:10px auto 10px;max-width:720px;font-weight:900}
+.sub{max-width:560px;margin:0 auto;opacity:.92;font-size:17px}
+.botones{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:18px}
+.btn{display:inline-block;background:var(--amarillo);color:var(--tinta);font-weight:800;text-decoration:none;padding:11px 18px;border-radius:999px}
+.btn.claro{background:rgba(255,255,255,.16);color:#fff}
+main{max-width:1080px;margin:0 auto;padding:26px 16px 40px}
+.filtros{display:flex;gap:8px;overflow-x:auto;padding-bottom:6px;margin-bottom:18px;scrollbar-width:none}
+.filtros button{flex:none;border:2px solid var(--azul);background:#fff;color:var(--azul);font-weight:700;font-size:15px;padding:7px 14px;border-radius:999px;cursor:pointer}
+.filtros button.on{background:var(--azul);color:#fff}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:18px}
+.card{background:#fff;border-radius:18px;overflow:hidden;box-shadow:0 4px 16px rgba(60,40,20,.08);display:flex;flex-direction:column}
+.card img{width:100%;aspect-ratio:4/5;object-fit:cover;display:block;background:#f1e6d6}
+.card .txt{padding:14px 16px 16px;display:flex;flex-direction:column;gap:6px;flex:1}
+.etq{font-size:12px;font-weight:800;color:var(--rojo);text-transform:uppercase;letter-spacing:.4px}
+.card h2{font-size:19px;line-height:1.2}
+.card p{color:var(--suave);font-size:15px;flex:1}
+.ver{margin-top:6px;text-align:center;background:var(--azul);color:#fff;font-weight:800;text-decoration:none;padding:11px;border-radius:12px}
+.ver:hover{background:var(--azul-osc)}
+.destacado{background:var(--amarillo);border-radius:18px;padding:16px 18px;margin-bottom:22px;display:flex;gap:12px;align-items:center}
+.destacado b{font-size:17px}
+@media (max-width:560px){.grid{grid-template-columns:1fr 1fr;gap:12px}.card .txt{padding:10px 11px 12px;gap:4px}.card h2{font-size:15.5px}.card p{font-size:13px}.etq{font-size:10.5px}.ver{font-size:13.5px;padding:9px 6px}.destacado{font-size:14px}}
+footer{background:#efe4d3;color:var(--suave);font-size:14px;text-align:center;padding:26px 18px 34px}
+footer p{max-width:640px;margin:6px auto}
+</style>
+</head>
+<body>
+<header>
+  <img class="logo" src="img/logo.png" alt="Logo de ¿Qué hace tu perro?">
+  <div class="marca">¿Qué hace tu perro?</div>
+  <h1>Lo que de verdad le gusta a tu perro 🐾</h1>
+  <p class="sub">Los productos de nuestros vídeos, en un solo sitio. Cosas útiles y que les encantan, sin tonterías caras que acaban olvidadas en una esquina (sí, como el juguete carísimo del calcetín 😂).</p>
+  <div class="botones">
+    <a class="btn" href="#productos">Ver los productos</a>
+    <a class="btn claro" href="https://www.facebook.com/1196547386884484" target="_blank" rel="noopener">Nuestros vídeos</a>
+  </div>
+</header>
+
+<main id="productos">
+  <div class="destacado"><span style="font-size:30px">💡</span><div><b>¿Vienes de un vídeo?</b><br>Busca el producto por su categoría. Cada uno sale en alguno de nuestros vídeos.</div></div>
+  <div class="filtros" id="filtros"></div>
+  <div class="grid" id="grid"></div>
+</main>
+
+<footer>
+  <p><b>¿Qué hace tu perro?</b> · Vídeos de perros con datos reales.</p>
+  <p>Como Afiliado de Amazon, obtengo ingresos por las compras adscritas que cumplen los requisitos aplicables. A ti no te cuesta nada más: el precio es el mismo.</p>
+  <p>Precios y disponibilidad los marca Amazon y pueden cambiar. Si tienes dudas sobre la salud o la comida de tu perro, consulta a tu veterinario.</p>
+</footer>
+
+<script>
+// Código de afiliado de Amazon: rellenar cuando Ray abra la cuenta (p. ej. "quehacetuperro-21")
+const TAG = "";
+
+const P = [
+  {cat:"Juguetes", img:"coche.jpg", etq:"Modo olfato", t:"Alfombra olfativa",
+   d:"Escondes premios entre las tiras y tu perro los busca con la nariz. Se entretiene un buen rato y usa su superpoder.", q:"alfombra olfativa perro"},
+  {cat:"Juguetes", img:"caja.jpg", etq:"El que sí le dura", t:"Juguete rellenable de premios",
+   d:"El juguete carísimo lo olvida en 5 minutos… este no, porque lleva premio dentro. Tipo Kong, de goma resistente.", q:"juguete rellenable premios perro kong"},
+  {cat:"Juguetes", img:"favorita.jpg", etq:"Para jugar contigo", t:"Lanzador de pelotas",
+   d:"Para lanzar más lejos sin mancharte la mano de babas. El plan favorito de cualquier perro: jugar con su persona.", q:"lanzador pelotas perro"},
+  {cat:"Descanso", img:"primera-noche.jpg", etq:"Primera noche", t:"Peluche con latido para cachorros",
+   d:"Para la primera noche en casa: un peluche que imita un latido y le hace compañía mientras se acostumbra.", q:"peluche latido cachorro"},
+  {cat:"Descanso", img:"cama.jpg", etq:"Si te roba la cama", t:"Cama donut redonda",
+   d:"Bordes altos para acurrucarse y apoyar la cabeza. A lo mejor así te deja un trocito de tu cama 😴", q:"cama donut perro"},
+  {cat:"Descanso", img:"abuelito.jpg", etq:"Para los abuelitos", t:"Cama ortopédica para perros mayores",
+   d:"Espuma firme que reparte el peso: ideal para perros mayores o con las articulaciones cansadas.", q:"cama ortopedica perro mayor"},
+  {cat:"Comida", img:"comida.jpg", etq:"Si come a toda prisa", t:"Comedero lento",
+   d:"Con laberinto para que coma más despacio en vez de tragárselo todo en 10 segundos.", q:"comedero lento perro"},
+  {cat:"Paseo y viaje", img:"nieve.jpg", etq:"Para el frío", t:"Abrigo impermeable para perro",
+   d:"Para los paseos de invierno con lluvia o nieve, sobre todo si tu perro es pequeño o de pelo corto.", q:"abrigo impermeable perro"},
+  {cat:"Paseo y viaje", img:"puerta.jpg", etq:"Cuando no estás", t:"Cámara para mascotas",
+   d:"Para ver qué hace tu perro cuando no estás (y descubrir si de verdad te espera en la puerta 🥺).", q:"camara mascotas perro"},
+  {cat:"Paseo y viaje", img:"mirada.jpg", etq:"En el coche", t:"Arnés y cinturón para el coche",
+   d:"Que disfrute del viaje bien sujeto: se engancha al cinturón del coche y va más seguro.", q:"cinturon seguridad perro coche arnes"},
+  {cat:"Cuidado", img:"playa.jpg", etq:"Secado exprés", t:"Albornoz de microfibra para perros",
+   d:"Para secarlo después del baño o la playa antes de que se sacuda justo a tu lado 💦", q:"albornoz microfibra perro"},
+  {cat:"Cuidado", img:"te-quiero.jpg", etq:"Mimos y pelo", t:"Guante quitapelo",
+   d:"Lo cepillas mientras lo acaricias: menos pelo en el sofá y un rato de mimos que le encanta.", q:"guante quitapelo perro"},
+];
+
+const enlace = q => "https://www.amazon.es/s?k=" + encodeURIComponent(q) + (TAG ? "&tag=" + TAG : "");
+const cats = ["Todos", ...new Set(P.map(p => p.cat))];
+const grid = document.getElementById("grid"), fil = document.getElementById("filtros");
+function pinta(c){
+  grid.innerHTML = P.filter(p => c==="Todos" || p.cat===c).map(p => `
+    <article class="card">
+      <img src="img/${p.img}" alt="${p.t}" loading="lazy">
+      <div class="txt">
+        <span class="etq">${p.etq}</span>
+        <h2>${p.t}</h2>
+        <p>${p.d}</p>
+        <a class="ver" href="${enlace(p.q)}" target="_blank" rel="nofollow sponsored noopener">Ver en Amazon →</a>
+      </div>
+    </article>`).join("");
+  [...fil.children].forEach(b => b.classList.toggle("on", b.textContent===c));
+}
+cats.forEach(c => { const b=document.createElement("button"); b.textContent=c; b.onclick=()=>pinta(c); fil.appendChild(b); });
+pinta("Todos");
+</script>
+</body>
+</html>
