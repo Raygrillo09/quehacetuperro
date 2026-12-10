@@ -3,118 +3,200 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Lo que de verdad le gusta a tu perro · ¿Qué hace tu perro?</title>
-<meta name="description" content="Los productos para perros de nuestros vídeos: juguetes, camas y cosas que de verdad les gustan. Elegidos por el canal ¿Qué hace tu perro?">
-<meta property="og:title" content="Lo que de verdad le gusta a tu perro 🐶">
-<meta property="og:description" content="Los productos de nuestros vídeos, en un solo sitio.">
-<meta property="og:image" content="img/portada.jpg">
+<title>Regalos y productos para perros que de verdad les gustan · ¿Qué hace tu perro?</title>
+<meta name="description" content="Juguetes, camas, regalos de Navidad y cosas útiles para tu perro, elegidos por el canal ¿Qué hace tu perro?. Cada producto sale en uno de nuestros vídeos.">
+<link rel="canonical" href="https://raygrillo09.github.io/quehacetuperro/">
+<meta name="theme-color" content="#3f78ab">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_ES">
+<meta property="og:site_name" content="¿Qué hace tu perro?">
+<meta property="og:url" content="https://raygrillo09.github.io/quehacetuperro/">
+<meta property="og:title" content="Lo que de verdad le gusta a tu perro 🐶🎁">
+<meta property="og:description" content="Regalos de Navidad, juguetes y camas para tu perro: los productos de nuestros vídeos, en un solo sitio.">
+<meta property="og:image" content="https://raygrillo09.github.io/quehacetuperro/img/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="img/favicon.png">
 <style>
-:root{--azul:#3f78ab;--azul-osc:#2c5a85;--amarillo:#ffd23f;--crema:#fff8ec;--tinta:#2a2320;--suave:#6f625a;--rojo:#e0393e}
+:root{--azul:#3f78ab;--azul-osc:#2c5a85;--amarillo:#ffd23f;--crema:#fff8ec;--tinta:#2a2320;--suave:#6f625a;--rojo:#e0393e;--verde:#1f7a4d}
 *{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
 body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--crema);color:var(--tinta);line-height:1.5}
 a{color:inherit}
-header{background:var(--azul);color:#fff;padding:28px 18px 34px;text-align:center}
-.logo{width:92px;height:92px;border-radius:50%;border:4px solid var(--amarillo);background:#fff;object-fit:cover}
-.marca{font-weight:900;font-size:15px;letter-spacing:.5px;color:var(--amarillo);margin-top:8px;text-transform:uppercase}
-h1{font-size:clamp(28px,7vw,44px);line-height:1.1;margin:10px auto 10px;max-width:720px;font-weight:900}
-.sub{max-width:560px;margin:0 auto;opacity:.92;font-size:17px}
-.botones{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:18px}
-.btn{display:inline-block;background:var(--amarillo);color:var(--tinta);font-weight:800;text-decoration:none;padding:11px 18px;border-radius:999px}
+header{background:var(--azul);color:#fff;padding:26px 18px 30px;text-align:center}
+.logo{width:84px;height:84px;border-radius:50%;border:4px solid var(--amarillo);background:#fff;object-fit:cover}
+.marca{font-weight:900;font-size:14px;letter-spacing:.5px;color:var(--amarillo);margin-top:6px;text-transform:uppercase}
+h1{font-size:clamp(27px,7vw,44px);line-height:1.1;margin:8px auto 10px;max-width:720px;font-weight:900}
+.sub{max-width:560px;margin:0 auto;opacity:.93;font-size:16.5px}
+.botones{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:16px}
+.btn{display:inline-block;background:var(--amarillo);color:var(--tinta);font-weight:800;text-decoration:none;padding:11px 18px;border-radius:999px;border:0;font-size:15px;cursor:pointer}
 .btn.claro{background:rgba(255,255,255,.16);color:#fff}
-main{max-width:1080px;margin:0 auto;padding:26px 16px 40px}
-.filtros{display:flex;gap:8px;overflow-x:auto;padding-bottom:6px;margin-bottom:18px;scrollbar-width:none}
+.confianza{display:flex;gap:8px 18px;justify-content:center;flex-wrap:wrap;margin-top:16px;font-size:13.5px;opacity:.95}
+main{max-width:1080px;margin:0 auto;padding:22px 16px 40px}
+.navidad{background:linear-gradient(135deg,#b3202a,#7d1219);color:#fff;border-radius:20px;padding:18px 18px 20px;margin-bottom:26px}
+.navidad h2{font-size:23px;line-height:1.2}
+.navidad .sub2{opacity:.9;font-size:15px;margin:4px 0 14px}
+.filtros{display:flex;gap:8px;overflow-x:auto;padding-bottom:6px;margin-bottom:16px;scrollbar-width:none;position:sticky;top:0;background:var(--crema);padding-top:8px;z-index:5}
+.filtros::-webkit-scrollbar{display:none}
 .filtros button{flex:none;border:2px solid var(--azul);background:#fff;color:var(--azul);font-weight:700;font-size:15px;padding:7px 14px;border-radius:999px;cursor:pointer}
 .filtros button.on{background:var(--azul);color:#fff}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:18px}
-.card{background:#fff;border-radius:18px;overflow:hidden;box-shadow:0 4px 16px rgba(60,40,20,.08);display:flex;flex-direction:column}
-.card img{width:100%;aspect-ratio:4/5;object-fit:cover;display:block;background:#f1e6d6}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:18px}
+.card{background:#fff;border-radius:18px;overflow:hidden;box-shadow:0 4px 16px rgba(60,40,20,.08);display:flex;flex-direction:column;color:var(--tinta)}
+.foto{position:relative;aspect-ratio:4/5;background:#f1e6d6}
+.foto img{width:100%;height:100%;object-fit:cover;display:block}
+.emoji{width:100%;height:100%;display:flex;align-items:center;justify-content:center;font-size:84px;background:linear-gradient(160deg,#ffe9a8,#ffd0b5)}
+.emoji.nav{background:linear-gradient(160deg,#ffe0e0,#d8f0df)}
+.chip{position:absolute;left:10px;top:10px;background:var(--amarillo);color:var(--tinta);font-size:11.5px;font-weight:800;padding:3px 9px;border-radius:999px}
 .card .txt{padding:14px 16px 16px;display:flex;flex-direction:column;gap:6px;flex:1}
 .etq{font-size:12px;font-weight:800;color:var(--rojo);text-transform:uppercase;letter-spacing:.4px}
-.card h2{font-size:19px;line-height:1.2}
+.card h3{font-size:19px;line-height:1.2}
 .card p{color:var(--suave);font-size:15px;flex:1}
 .ver{margin-top:6px;text-align:center;background:var(--azul);color:#fff;font-weight:800;text-decoration:none;padding:11px;border-radius:12px}
 .ver:hover{background:var(--azul-osc)}
-.destacado{background:var(--amarillo);border-radius:18px;padding:16px 18px;margin-bottom:22px;display:flex;gap:12px;align-items:center}
-.destacado b{font-size:17px}
-@media (max-width:560px){.grid{grid-template-columns:1fr 1fr;gap:12px}.card .txt{padding:10px 11px 12px;gap:4px}.card h2{font-size:15.5px}.card p{font-size:13px}.etq{font-size:10.5px}.ver{font-size:13.5px;padding:9px 6px}.destacado{font-size:14px}}
+.video{font-size:13.5px;text-align:center;color:var(--azul);font-weight:700;text-decoration:none}
+.video:hover{text-decoration:underline}
+.compartir{background:#fff;border-radius:18px;padding:18px;margin-top:28px;text-align:center;box-shadow:0 4px 16px rgba(60,40,20,.06)}
+.compartir h2{font-size:20px;margin-bottom:4px}
+.compartir p{color:var(--suave);margin-bottom:12px}
+.wa{background:#25d366;color:#fff}
 footer{background:#efe4d3;color:var(--suave);font-size:14px;text-align:center;padding:26px 18px 34px}
 footer p{max-width:640px;margin:6px auto}
+@media (max-width:560px){
+ .grid{grid-template-columns:1fr 1fr;gap:12px}
+ .card .txt{padding:10px 11px 12px;gap:4px}
+ .card h3{font-size:15.5px}.card p{font-size:13px}.etq{font-size:10.5px}
+ .ver{font-size:13.5px;padding:9px 6px}.video{font-size:12px}
+ .emoji{font-size:62px}.chip{font-size:10px;left:7px;top:7px}
+ .navidad{padding:16px 12px 14px}.navidad h2{font-size:20px}
+}
 </style>
 </head>
 <body>
 <header>
-  <img class="logo" src="img/logo.png" alt="Logo de ¿Qué hace tu perro?">
+  <img class="logo" src="img/logo.png" alt="Logo de ¿Qué hace tu perro?" width="84" height="84">
   <div class="marca">¿Qué hace tu perro?</div>
   <h1>Lo que de verdad le gusta a tu perro 🐾</h1>
   <p class="sub">Los productos de nuestros vídeos, en un solo sitio. Cosas útiles y que les encantan, sin tonterías caras que acaban olvidadas en una esquina (sí, como el juguete carísimo del calcetín 😂).</p>
   <div class="botones">
-    <a class="btn" href="#productos">Ver los productos</a>
-    <a class="btn claro" href="https://www.facebook.com/1196547386884484" target="_blank" rel="noopener">Nuestros vídeos</a>
+    <a class="btn" href="#navidad">🎁 Regalos de Navidad</a>
+    <a class="btn claro" href="#productos">Ver todo</a>
   </div>
+  <div class="confianza"><span>✔️ Se compra en Amazon</span><span>✔️ Mismo precio para ti</span><span>✔️ Ideas sacadas de nuestros vídeos</span></div>
 </header>
 
-<main id="productos">
-  <div class="destacado"><span style="font-size:30px">💡</span><div><b>¿Vienes de un vídeo?</b><br>Busca el producto por su categoría. Cada uno sale en alguno de nuestros vídeos.</div></div>
-  <div class="filtros" id="filtros"></div>
-  <div class="grid" id="grid"></div>
+<main>
+  <section class="navidad" id="navidad">
+    <h2>🎄 Regalos de Navidad para tu perro</h2>
+    <p class="sub2">Él también se porta bien todo el año (más o menos 😇). Ideas para que tenga su regalo bajo el árbol.</p>
+    <div class="grid" id="gridNavidad"></div>
+  </section>
+
+  <section id="productos">
+    <div class="filtros" id="filtros"></div>
+    <div class="grid" id="grid"></div>
+  </section>
+
+  <section class="compartir">
+    <h2>¿Conoces a alguien con perro? 🐶</h2>
+    <p>Pásale la tienda, que seguro que le viene bien una idea de regalo.</p>
+    <div class="botones">
+      <a class="btn wa" id="wa" target="_blank" rel="noopener">Enviar por WhatsApp</a>
+      <button class="btn" id="copiar">Copiar enlace</button>
+      <a class="btn claro" style="background:var(--azul)" href="https://www.facebook.com/1196547386884484" target="_blank" rel="noopener">Ver nuestros vídeos</a>
+    </div>
+  </section>
 </main>
 
 <footer>
   <p><b>¿Qué hace tu perro?</b> · Vídeos de perros con datos reales.</p>
   <p>Como Afiliado de Amazon, obtengo ingresos por las compras adscritas que cumplen los requisitos aplicables. A ti no te cuesta nada más: el precio es el mismo.</p>
-  <p>Precios y disponibilidad los marca Amazon y pueden cambiar. Si tienes dudas sobre la salud o la comida de tu perro, consulta a tu veterinario.</p>
+  <p>Precios, envíos y disponibilidad los marca Amazon y pueden cambiar. Si tienes dudas sobre la salud o la comida de tu perro, consulta a tu veterinario.</p>
 </footer>
 
 <script>
-// Código de afiliado de Amazon: rellenar cuando Ray abra la cuenta (p. ej. "quehacetuperro-21")
 const TAG = "5chollostech-21";
+const PAGINA = "https://www.facebook.com/1196547386884484";
+const URL_TIENDA = "https://raygrillo09.github.io/quehacetuperro/";
+
+// img: foto de nuestros episodios (img/*.webp) o emoji; v: reel donde sale (si no, la página)
+const NAV = [
+  {emoji:"📅", t:"Calendario de adviento para perros", etq:"Cuenta atrás", d:"Una ventanita con premio cada día hasta Navidad. Si llegas tarde, ¡empezad ya y os ponéis al día! 😂", q:"calendario adviento perro"},
+  {img:"nieve", t:"Jersey navideño para perro", etq:"La foto de Navidad", d:"Para el frío y para la foto familiar de este año. Mira bien la talla de espalda antes de pedirlo.", q:"jersey navidad perro"},
+  {emoji:"🧦", t:"Calcetín de Navidad con juguetes", etq:"Regalo hecho", d:"Un calcetín ya lleno de juguetes: lo cuelgas en el árbol y el día de Navidad, a jugar.", q:"calcetin navidad juguetes perro"},
+  {emoji:"🎁", t:"Set de juguetes de peluche navideños", etq:"Para estrenar", d:"Peluches con motivos navideños que suenan. Vigílalo si es de los que los destripan en 5 minutos.", q:"juguetes navidad perro peluche"},
+];
 
 const P = [
-  {cat:"Juguetes", img:"coche.jpg", etq:"Modo olfato", t:"Alfombra olfativa",
-   d:"Escondes premios entre las tiras y tu perro los busca con la nariz. Se entretiene un buen rato y usa su superpoder.", q:"alfombra olfativa perro"},
-  {cat:"Juguetes", img:"caja.jpg", etq:"El que sí le dura", t:"Juguete rellenable de premios",
-   d:"El juguete carísimo lo olvida en 5 minutos… este no, porque lleva premio dentro. Tipo Kong, de goma resistente.", q:"juguete rellenable premios perro kong"},
-  {cat:"Juguetes", img:"favorita.jpg", etq:"Para jugar contigo", t:"Lanzador de pelotas",
-   d:"Para lanzar más lejos sin mancharte la mano de babas. El plan favorito de cualquier perro: jugar con su persona.", q:"lanzador pelotas perro"},
-  {cat:"Descanso", img:"primera-noche.jpg", etq:"Primera noche", t:"Peluche con latido para cachorros",
+  {cat:"Juguetes", img:"coche", etq:"Modo olfato", t:"Alfombra olfativa",
+   d:"Escondes premios entre las tiras y tu perro los busca con la nariz. Se entretiene un buen rato y usa su superpoder.", q:"alfombra olfativa perro", v:"https://www.facebook.com/reel/1798254801407149"},
+  {cat:"Juguetes", img:"caja", etq:"El que sí le dura", t:"Juguete rellenable de premios",
+   d:"El juguete carísimo lo olvida en 5 minutos… este no, porque lleva premio dentro. Tipo Kong, de goma resistente.", q:"juguete rellenable premios perro kong", v:"https://www.facebook.com/reel/1534102212160071"},
+  {cat:"Juguetes", img:"musica", etq:"Para perros listos", t:"Juego de inteligencia",
+   d:"Tiene que mover piezas para encontrar el premio. Ideal para los días de lluvia sin paseo largo.", q:"juguete inteligencia perro interactivo"},
+  {cat:"Juguetes", img:"favorita", etq:"Para jugar contigo", t:"Lanzador de pelotas",
+   d:"Para lanzar más lejos sin mancharte la mano de babas. El plan favorito de cualquier perro: jugar con su persona.", q:"lanzador pelotas perro", v:"https://www.facebook.com/reel/1330754705859091"},
+  {cat:"Descanso", img:"primera-noche", etq:"Primera noche", t:"Peluche con latido para cachorros",
    d:"Para la primera noche en casa: un peluche que imita un latido y le hace compañía mientras se acostumbra.", q:"peluche latido cachorro"},
-  {cat:"Descanso", img:"cama.jpg", etq:"Si te roba la cama", t:"Cama donut redonda",
-   d:"Bordes altos para acurrucarse y apoyar la cabeza. A lo mejor así te deja un trocito de tu cama 😴", q:"cama donut perro"},
-  {cat:"Descanso", img:"abuelito.jpg", etq:"Para los abuelitos", t:"Cama ortopédica para perros mayores",
+  {cat:"Descanso", img:"cama", etq:"Si te roba la cama", t:"Cama donut redonda",
+   d:"Bordes altos para acurrucarse y apoyar la cabeza. A lo mejor así te deja un trocito de tu cama 😴", q:"cama donut perro", v:"https://www.facebook.com/reel/4480479562212930"},
+  {cat:"Descanso", img:"abuelito", etq:"Para los abuelitos", t:"Cama ortopédica para perros mayores",
    d:"Espuma firme que reparte el peso: ideal para perros mayores o con las articulaciones cansadas.", q:"cama ortopedica perro mayor"},
-  {cat:"Comida", img:"comida.jpg", etq:"Si come a toda prisa", t:"Comedero lento",
-   d:"Con laberinto para que coma más despacio en vez de tragárselo todo en 10 segundos.", q:"comedero lento perro"},
-  {cat:"Paseo y viaje", img:"nieve.jpg", etq:"Para el frío", t:"Abrigo impermeable para perro",
-   d:"Para los paseos de invierno con lluvia o nieve, sobre todo si tu perro es pequeño o de pelo corto.", q:"abrigo impermeable perro"},
-  {cat:"Paseo y viaje", img:"puerta.jpg", etq:"Cuando no estás", t:"Cámara para mascotas",
-   d:"Para ver qué hace tu perro cuando no estás (y descubrir si de verdad te espera en la puerta 🥺).", q:"camara mascotas perro"},
-  {cat:"Paseo y viaje", img:"mirada.jpg", etq:"En el coche", t:"Arnés y cinturón para el coche",
+  {cat:"Comida", img:"comida", etq:"Si come a toda prisa", t:"Comedero lento",
+   d:"Con laberinto para que coma más despacio en vez de tragárselo todo en 10 segundos.", q:"comedero lento perro", v:"https://www.facebook.com/reel/1634510738720854"},
+  {cat:"Comida", emoji:"👅", etq:"Para calmarse", t:"Alfombra para lamer",
+   d:"Untas un poco de su comida húmeda y se pasa un rato lamiendo tranquilo. Útil en el baño o en el veterinario.", q:"alfombra lamer perro"},
+  {cat:"Paseo y viaje", img:"puerta", etq:"Cuando no estás", t:"Cámara para mascotas",
+   d:"Para ver qué hace tu perro cuando no estás (y descubrir si de verdad te espera en la puerta 🥺).", q:"camara mascotas perro", v:"https://www.facebook.com/reel/2658215061273679"},
+  {cat:"Paseo y viaje", img:"mirada", etq:"En el coche", t:"Arnés y cinturón para el coche",
    d:"Que disfrute del viaje bien sujeto: se engancha al cinturón del coche y va más seguro.", q:"cinturon seguridad perro coche arnes"},
-  {cat:"Cuidado", img:"playa.jpg", etq:"Secado exprés", t:"Albornoz de microfibra para perros",
-   d:"Para secarlo después del baño o la playa antes de que se sacuda justo a tu lado 💦", q:"albornoz microfibra perro"},
-  {cat:"Cuidado", img:"te-quiero.jpg", etq:"Mimos y pelo", t:"Guante quitapelo",
+  {cat:"Paseo y viaje", emoji:"📍", etq:"Que no se pierda", t:"Funda para localizador en el collar",
+   d:"Para llevar un localizador (tipo AirTag) bien sujeto al collar y saber dónde está si se escapa.", q:"funda airtag collar perro"},
+  {cat:"Cuidado", img:"playa", etq:"Secado exprés", t:"Albornoz de microfibra para perros",
+   d:"Para secarlo después del baño o la playa antes de que se sacuda justo a tu lado 💦", q:"albornoz microfibra perro", v:"https://www.facebook.com/reel/2244055349507297"},
+  {cat:"Cuidado", emoji:"🐾", etq:"Patas limpias", t:"Limpiador de patas",
+   d:"Un vaso con cerdas suaves: metes la pata, giras y sale limpia. Adiós a las huellas de barro en casa.", q:"limpiador patas perro"},
+  {cat:"Cuidado", img:"te-quiero", etq:"Mimos y pelo", t:"Guante quitapelo",
    d:"Lo cepillas mientras lo acaricias: menos pelo en el sofá y un rato de mimos que le encanta.", q:"guante quitapelo perro"},
 ];
 
-const enlace = q => "https://www.amazon.es/s?k=" + encodeURIComponent(q) + (TAG ? "&tag=" + TAG : "");
+const enlace = q => "https://www.amazon.es/s?k=" + encodeURIComponent(q) + "&tag=" + TAG;
+const foto = (p, nav) => p.img
+  ? `<img src="img/${p.img}.webp" alt="${p.t}" loading="lazy" width="540" height="675">`
+  : `<div class="emoji${nav ? " nav" : ""}" role="img" aria-label="${p.t}">${p.emoji}</div>`;
+const tarjeta = (p, nav) => `
+  <article class="card">
+    <div class="foto">${foto(p, nav)}${nav ? '<span class="chip">🎄 Navidad</span>' : ""}</div>
+    <div class="txt">
+      <span class="etq">${p.etq}</span>
+      <h3>${p.t}</h3>
+      <p>${p.d}</p>
+      <a class="ver" href="${enlace(p.q)}" target="_blank" rel="nofollow sponsored noopener">Ver precio en Amazon →</a>
+      ${p.v ? `<a class="video" href="${p.v}" target="_blank" rel="noopener">▶ Sale en este vídeo</a>` : ""}
+    </div>
+  </article>`;
+
+document.getElementById("gridNavidad").innerHTML = NAV.map(p => tarjeta(p, true)).join("");
 const cats = ["Todos", ...new Set(P.map(p => p.cat))];
 const grid = document.getElementById("grid"), fil = document.getElementById("filtros");
 function pinta(c){
-  grid.innerHTML = P.filter(p => c==="Todos" || p.cat===c).map(p => `
-    <article class="card">
-      <img src="img/${p.img}" alt="${p.t}" loading="lazy">
-      <div class="txt">
-        <span class="etq">${p.etq}</span>
-        <h2>${p.t}</h2>
-        <p>${p.d}</p>
-        <a class="ver" href="${enlace(p.q)}" target="_blank" rel="nofollow sponsored noopener">Ver en Amazon →</a>
-      </div>
-    </article>`).join("");
+  grid.innerHTML = P.filter(p => c==="Todos" || p.cat===c).map(p => tarjeta(p)).join("");
   [...fil.children].forEach(b => b.classList.toggle("on", b.textContent===c));
 }
 cats.forEach(c => { const b=document.createElement("button"); b.textContent=c; b.onclick=()=>pinta(c); fil.appendChild(b); });
 pinta("Todos");
+
+const msg = "Mira esta tienda de cosas para perros, hay ideas de regalo 🐶🎁 " + URL_TIENDA;
+document.getElementById("wa").href = "https://wa.me/?text=" + encodeURIComponent(msg);
+document.getElementById("copiar").onclick = async e => {
+  try { await navigator.clipboard.writeText(URL_TIENDA); e.target.textContent = "¡Copiado! ✔️"; }
+  catch { prompt("Copia el enlace:", URL_TIENDA); }
+};
+
+// Datos para Google: lista de productos
+const ld = {"@context":"https://schema.org","@type":"ItemList","name":"Productos para perros de ¿Qué hace tu perro?",
+  "itemListElement":[...NAV,...P].map((p,i)=>({"@type":"ListItem","position":i+1,"name":p.t,"url":enlace(p.q)}))};
+const s = document.createElement("script"); s.type="application/ld+json"; s.textContent=JSON.stringify(ld); document.head.appendChild(s);
 </script>
 </body>
 </html>
