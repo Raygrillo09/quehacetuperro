@@ -62,7 +62,32 @@ main{max-width:1080px;margin:0 auto;padding:22px 16px 40px}
 .wa{background:#25d366;color:#fff}
 footer{background:#efe4d3;color:var(--suave);font-size:14px;text-align:center;padding:26px 18px 34px}
 footer p{max-width:640px;margin:6px auto}
+.cuenta{background:var(--amarillo);color:var(--tinta);text-align:center;font-weight:800;font-size:14.5px;padding:9px 14px}
+.cuenta small{font-weight:600;opacity:.8}
+.quiz{background:#fff;border-radius:20px;padding:20px 18px;margin-bottom:26px;box-shadow:0 6px 22px rgba(60,40,20,.10);border:3px solid var(--amarillo)}
+.quiz h2{font-size:23px;line-height:1.2}
+.quiz .sub2{color:var(--suave);margin:4px 0 12px}
+.preg{font-weight:800;margin:12px 0 8px}
+.ops{display:flex;flex-wrap:wrap;gap:8px}
+.ops button{border:2px solid #e8dccb;background:var(--crema);font-size:15px;font-weight:700;padding:9px 13px;border-radius:14px;cursor:pointer;color:var(--tinta)}
+.ops button.on{border-color:var(--azul);background:var(--azul);color:#fff}
+#resQuiz{margin-top:16px}
+#resQuiz h3{font-size:18px;margin-bottom:10px}
+.fav{position:absolute;right:10px;top:10px;background:#fff;color:var(--rojo);font-size:11.5px;font-weight:800;padding:3px 9px;border-radius:999px;box-shadow:0 2px 6px rgba(0,0,0,.15)}
+.emoji{flex-direction:column;gap:8px;background-image:radial-gradient(rgba(255,255,255,.55) 2px,transparent 2.5px),linear-gradient(160deg,#ffe9a8,#ffd0b5);background-size:22px 22px,100% 100%}
+.emoji.nav{background-image:radial-gradient(rgba(255,255,255,.7) 2px,transparent 2.5px),linear-gradient(160deg,#ffd9d9,#cfeedd)}
+.emoji span{font-size:13px;font-weight:800;color:var(--tinta);background:rgba(255,255,255,.75);padding:3px 10px;border-radius:999px}
+.faq{margin-top:28px}
+.faq h2{font-size:22px;margin-bottom:10px;text-align:center}
+.faq details{background:#fff;border-radius:14px;padding:13px 16px;margin-bottom:9px;box-shadow:0 3px 10px rgba(60,40,20,.05)}
+.faq summary{font-weight:800;cursor:pointer}
+.faq details p{color:var(--suave);margin-top:7px}
+.fija{display:none}
 @media (max-width:560px){
+ .fija{display:block;position:fixed;left:12px;right:12px;bottom:12px;z-index:20;text-align:center;background:var(--rojo);color:#fff;font-weight:800;text-decoration:none;padding:13px;border-radius:999px;box-shadow:0 6px 18px rgba(0,0,0,.25)}
+ footer{padding-bottom:84px}
+ .fav{font-size:10px;right:7px;top:7px}
+ .emoji span{font-size:11px}
  .grid{grid-template-columns:1fr 1fr;gap:12px}
  .card .txt{padding:10px 11px 12px;gap:4px}
  .card h3{font-size:15.5px}.card p{font-size:13px}.etq{font-size:10.5px}
@@ -73,19 +98,31 @@ footer p{max-width:640px;margin:6px auto}
 </style>
 </head>
 <body>
+<div class="cuenta" id="cuenta"></div>
 <header>
   <img class="logo" src="img/logo.png" alt="Logo de ¿Qué hace tu perro?" width="84" height="84">
   <div class="marca">¿Qué hace tu perro?</div>
   <h1>Lo que de verdad le gusta a tu perro 🐾</h1>
   <p class="sub">Los productos de nuestros vídeos, en un solo sitio. Cosas útiles y que les encantan, sin tonterías caras que acaban olvidadas en una esquina (sí, como el juguete carísimo del calcetín 😂).</p>
   <div class="botones">
-    <a class="btn" href="#navidad">🎁 Regalos de Navidad</a>
+    <a class="btn" href="#quiz">🎁 Encuentra su regalo</a>
+    <a class="btn claro" href="#navidad">Navidad</a>
     <a class="btn claro" href="#productos">Ver todo</a>
   </div>
   <div class="confianza"><span>✔️ Se compra en Amazon</span><span>✔️ Mismo precio para ti</span><span>✔️ Ideas sacadas de nuestros vídeos</span></div>
 </header>
 
 <main>
+  <section class="quiz" id="quiz">
+    <h2>🐶 ¿Qué le regalo a mi perro?</h2>
+    <p class="sub2">Contesta 2 preguntas y te decimos lo que mejor le va. Tardas 10 segundos.</p>
+    <div class="preg">1. ¿Cómo es tu perro?</div>
+    <div class="ops" id="opsEdad"></div>
+    <div class="preg">2. ¿Qué es lo que más le gusta?</div>
+    <div class="ops" id="opsGusto"></div>
+    <div id="resQuiz"></div>
+  </section>
+
   <section class="navidad" id="navidad">
     <h2>🎄 Regalos de Navidad para tu perro</h2>
     <p class="sub2">Él también se porta bien todo el año (más o menos 😇). Ideas para que tenga su regalo bajo el árbol.</p>
@@ -95,6 +132,14 @@ footer p{max-width:640px;margin:6px auto}
   <section id="productos">
     <div class="filtros" id="filtros"></div>
     <div class="grid" id="grid"></div>
+  </section>
+
+  <section class="faq">
+    <h2>Preguntas rápidas</h2>
+    <details><summary>¿Dónde se compra?</summary><p>En Amazon. Al pulsar «Ver precio en Amazon» se abre Amazon con ese tipo de producto, y allí eliges el modelo, la talla y el color. El pago, el envío y las devoluciones son los de Amazon de siempre.</p></details>
+    <details><summary>¿Me cuesta algo más comprar desde aquí?</summary><p>No. Pagas lo mismo. Amazon nos da una pequeña comisión por recomendarlo, y eso nos ayuda a seguir haciendo vídeos.</p></details>
+    <details><summary>¿Llega antes de Navidad?</summary><p>Mira la fecha de entrega que pone Amazon en cada producto antes de pedirlo. Con Prime suele llegar en 1 o 2 días, pero en diciembre conviene no dejarlo para el último momento.</p></details>
+    <details><summary>¿Cómo elegís los productos?</summary><p>Son cosas que salen o encajan con nuestros vídeos y que resuelven algo de verdad: que coma despacio, que no se aburra, que duerma mejor… Mira las opiniones en Amazon y elige la que tenga mejor nota.</p></details>
   </section>
 
   <section class="compartir">
@@ -113,6 +158,7 @@ footer p{max-width:640px;margin:6px auto}
   <p>Como Afiliado de Amazon, obtengo ingresos por las compras adscritas que cumplen los requisitos aplicables. A ti no te cuesta nada más: el precio es el mismo.</p>
   <p>Precios, envíos y disponibilidad los marca Amazon y pueden cambiar. Si tienes dudas sobre la salud o la comida de tu perro, consulta a tu veterinario.</p>
 </footer>
+<a class="fija" href="#quiz">🎁 ¿Qué le regalo? Descúbrelo aquí</a>
 
 <script>
 const TAG = "5chollostech-21";
@@ -160,13 +206,35 @@ const P = [
    d:"Lo cepillas mientras lo acaricias: menos pelo en el sofá y un rato de mimos que le encanta.", q:"guante quitapelo perro"},
 ];
 
+// Para el test: edad (c cachorro, a adulto, m mayor) y gustos; fav = favoritos del canal
+const PERFIL = {
+  "Calendario de adviento para perros":{e:"cam",g:["comer","jugar"]},
+  "Jersey navideño para perro":{e:"cam",g:["pasear"]},
+  "Calcetín de Navidad con juguetes":{e:"ca",g:["jugar"]},
+  "Set de juguetes de peluche navideños":{e:"ca",g:["jugar","mimos"]},
+  "Alfombra olfativa":{e:"cam",g:["comer","jugar"],fav:1},
+  "Juguete rellenable de premios":{e:"ca",g:["jugar","comer"],fav:1},
+  "Juego de inteligencia":{e:"am",g:["jugar","comer"]},
+  "Lanzador de pelotas":{e:"a",g:["jugar","pasear"]},
+  "Peluche con latido para cachorros":{e:"c",g:["dormir","mimos"]},
+  "Cama donut redonda":{e:"cam",g:["dormir","mimos"],fav:1},
+  "Cama ortopédica para perros mayores":{e:"m",g:["dormir"]},
+  "Comedero lento":{e:"cam",g:["comer"]},
+  "Alfombra para lamer":{e:"cam",g:["comer","mimos"]},
+  "Cámara para mascotas":{e:"cam",g:["mimos"]},
+  "Arnés y cinturón para el coche":{e:"cam",g:["pasear"]},
+  "Funda para localizador en el collar":{e:"ca",g:["pasear"]},
+  "Albornoz de microfibra para perros":{e:"cam",g:["pasear"]},
+  "Limpiador de patas":{e:"cam",g:["pasear"]},
+  "Guante quitapelo":{e:"cam",g:["mimos"]},
+};
 const enlace = q => "https://www.amazon.es/s?k=" + encodeURIComponent(q) + "&tag=" + TAG;
 const foto = (p, nav) => p.img
   ? `<img src="img/${p.img}.webp" alt="${p.t}" loading="lazy" width="540" height="675">`
-  : `<div class="emoji${nav ? " nav" : ""}" role="img" aria-label="${p.t}">${p.emoji}</div>`;
+  : `<div class="emoji${nav ? " nav" : ""}" role="img" aria-label="${p.t}">${p.emoji}<span>${p.etq}</span></div>`;
 const tarjeta = (p, nav) => `
   <article class="card">
-    <div class="foto">${foto(p, nav)}${nav ? '<span class="chip">🎄 Navidad</span>' : ""}</div>
+    <div class="foto">${foto(p, nav)}${nav ? '<span class="chip">🎄 Navidad</span>' : ""}${PERFIL[p.t]?.fav ? '<span class="fav">❤️ Favorito del canal</span>' : ""}</div>
     <div class="txt">
       <span class="etq">${p.etq}</span>
       <h3>${p.t}</h3>
@@ -185,6 +253,38 @@ function pinta(c){
 }
 cats.forEach(c => { const b=document.createElement("button"); b.textContent=c; b.onclick=()=>pinta(c); fil.appendChild(b); });
 pinta("Todos");
+
+// Cuenta atrás de Navidad (solo hasta el 25-dic; luego desaparece)
+(() => {
+  const hoy = new Date(), el = document.getElementById("cuenta");
+  const nav = new Date(hoy.getFullYear(), 11, 25);
+  const dias = Math.ceil((nav - new Date(hoy.getFullYear(), hoy.getMonth(), hoy.getDate())) / 864e5);
+  if (hoy.getMonth() !== 11 || dias < 1) { el.remove(); return; }
+  el.innerHTML = `🎄 Quedan <b>${dias} ${dias===1?"día":"días"}</b> para Navidad · <small>mira la fecha de entrega en Amazon antes de pedir</small>`;
+})();
+
+// Test "¿Qué le regalo?"
+const EDADES = [["c","🍼 Cachorro"],["a","🐕 Adulto"],["m","👴 Mayor"]];
+const GUSTOS = [["jugar","🎾 Jugar"],["comer","🍖 Comer"],["dormir","😴 Dormir"],["pasear","🌳 Pasear"],["mimos","🥰 Mimos"]];
+const elec = {e:null,g:null};
+function botones(id, lista, k){
+  const caja = document.getElementById(id);
+  lista.forEach(([v,txt]) => { const b=document.createElement("button"); b.textContent=txt; b.onclick=()=>{
+    elec[k]=v; [...caja.children].forEach(x=>x.classList.toggle("on",x===b)); recomienda(); }; caja.appendChild(b); });
+}
+function recomienda(){
+  if (!elec.e || !elec.g) return;
+  const todos = [...NAV.map(p=>({...p,nav:1})), ...P];
+  const pts = p => { const f=PERFIL[p.t]||{e:"",g:[]}; return (f.g.includes(elec.g)?3:0) + (f.e.includes(elec.e)?2:0) + (f.e===elec.e && f.g.includes(elec.g)?1.5:0) + (f.fav?1:0) + (p.nav?0.5:0); };
+  const top = todos.filter(p=>(PERFIL[p.t]||{e:""}).e.includes(elec.e)).sort((a,b)=>pts(b)-pts(a)).slice(0,3);
+  const r = document.getElementById("resQuiz");
+  r.innerHTML = `<h3>✨ Nuestras 3 ideas para tu perro:</h3><div class="grid">${top.map(p=>tarjeta(p,p.nav)).join("")}</div>`;
+  r.scrollIntoView({behavior:"smooth",block:"start"});
+}
+botones("opsEdad", EDADES, "e"); botones("opsGusto", GUSTOS, "g");
+const fija = document.querySelector(".fija");
+new IntersectionObserver(([x]) => fija.style.display = x.isIntersecting ? "none" : "")
+  .observe(document.getElementById("quiz"));
 
 const msg = "Mira esta tienda de cosas para perros, hay ideas de regalo 🐶🎁 " + URL_TIENDA;
 document.getElementById("wa").href = "https://wa.me/?text=" + encodeURIComponent(msg);
