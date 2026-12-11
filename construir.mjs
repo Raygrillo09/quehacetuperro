@@ -5,10 +5,10 @@ const TAG = '5chollostech-21';
 const URL_TIENDA = 'https://raygrillo09.github.io/quehacetuperro/';
 const { productos } = JSON.parse(fs.readFileSync('productos.json', 'utf8'));
 const esc = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
-const enlace = p => `https://www.amazon.es/dp/${p.asin}?tag=${TAG}`;
+const enlace = p => p.asin ? `https://www.amazon.es/dp/${p.asin}?tag=${TAG}` : `https://www.amazon.es/s?k=${encodeURIComponent(p.q)}&tag=${TAG}`;
 
 const tarjeta = (p, nav) => `<article class="card" data-cat="${esc(p.cat)}" id="${nav ? 'n-' : ''}${p.id}">
-  <div class="foto"><img src="img/${p.img}" alt="${esc(p.alt)}" loading="lazy" width="600" height="750">${nav ? '<span class="chip">🎄 Regalo</span>' : ''}${p.fav ? '<span class="fav">❤️ Favorito del canal</span>' : ''}</div>
+  <div class="foto oficial"><img src="img/${p.img}" alt="${esc(p.alt)}" loading="lazy" width="600" height="750">${nav ? '<span class="chip">🎄 Regalo</span>' : ''}${p.fav ? '<span class="fav">❤️ Favorito del canal</span>' : ''}</div>
   <div class="txt">
     <span class="etq">${esc(p.etq)}</span>
     <h3>${esc(p.t)}</h3>
