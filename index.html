@@ -230,7 +230,7 @@ const PERFIL = {
 };
 const enlace = q => "https://www.amazon.es/s?k=" + encodeURIComponent(q) + "&tag=" + TAG;
 const foto = (p, nav) => p.svg
-  ? `<img src="img/prod/${p.svg}.svg" alt="${p.t}" loading="lazy" width="400" height="500">`
+  ? `<img src="img/prod/${p.svg}.webp" alt="${p.t}" loading="lazy" width="540" height="675">`
   : p.img
   ? `<img src="img/${p.img}.webp" alt="${p.t}" loading="lazy" width="540" height="675">`
   : `<div class="emoji${nav ? " nav" : ""}" role="img" aria-label="${p.t}">${p.emoji}<span>${p.etq}</span></div>`;
