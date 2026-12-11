@@ -167,10 +167,10 @@ const URL_TIENDA = "https://raygrillo09.github.io/quehacetuperro/";
 
 // img: foto de nuestros episodios (img/*.webp) o emoji; v: reel donde sale (si no, la página)
 const NAV = [
-  {emoji:"📅", t:"Calendario de adviento para perros", etq:"Cuenta atrás", d:"Una ventanita con premio cada día hasta Navidad. Si llegas tarde, ¡empezad ya y os ponéis al día! 😂", q:"calendario adviento perro"},
+  {svg:"calendario", t:"Calendario de adviento para perros", etq:"Cuenta atrás", d:"Una ventanita con premio cada día hasta Navidad. Si llegas tarde, ¡empezad ya y os ponéis al día! 😂", q:"calendario adviento perro"},
   {img:"nieve", t:"Jersey navideño para perro", etq:"La foto de Navidad", d:"Para el frío y para la foto familiar de este año. Mira bien la talla de espalda antes de pedirlo.", q:"jersey navidad perro"},
-  {emoji:"🧦", t:"Calcetín de Navidad con juguetes", etq:"Regalo hecho", d:"Un calcetín ya lleno de juguetes: lo cuelgas en el árbol y el día de Navidad, a jugar.", q:"calcetin navidad juguetes perro"},
-  {emoji:"🎁", t:"Set de juguetes de peluche navideños", etq:"Para estrenar", d:"Peluches con motivos navideños que suenan. Vigílalo si es de los que los destripan en 5 minutos.", q:"juguetes navidad perro peluche"},
+  {svg:"calcetin", t:"Calcetín de Navidad con juguetes", etq:"Regalo hecho", d:"Un calcetín ya lleno de juguetes: lo cuelgas en el árbol y el día de Navidad, a jugar.", q:"calcetin navidad juguetes perro"},
+  {svg:"peluches", t:"Set de juguetes de peluche navideños", etq:"Para estrenar", d:"Peluches con motivos navideños que suenan. Vigílalo si es de los que los destripan en 5 minutos.", q:"juguetes navidad perro peluche"},
 ];
 
 const P = [
@@ -190,17 +190,17 @@ const P = [
    d:"Espuma firme que reparte el peso: ideal para perros mayores o con las articulaciones cansadas.", q:"cama ortopedica perro mayor"},
   {cat:"Comida", img:"comida", etq:"Si come a toda prisa", t:"Comedero lento",
    d:"Con laberinto para que coma más despacio en vez de tragárselo todo en 10 segundos.", q:"comedero lento perro", v:"https://www.facebook.com/reel/1634510738720854"},
-  {cat:"Comida", emoji:"👅", etq:"Para calmarse", t:"Alfombra para lamer",
+  {cat:"Comida", svg:"lamer", etq:"Para calmarse", t:"Alfombra para lamer",
    d:"Untas un poco de su comida húmeda y se pasa un rato lamiendo tranquilo. Útil en el baño o en el veterinario.", q:"alfombra lamer perro"},
   {cat:"Paseo y viaje", img:"puerta", etq:"Cuando no estás", t:"Cámara para mascotas",
    d:"Para ver qué hace tu perro cuando no estás (y descubrir si de verdad te espera en la puerta 🥺).", q:"camara mascotas perro", v:"https://www.facebook.com/reel/2658215061273679"},
   {cat:"Paseo y viaje", img:"mirada", etq:"En el coche", t:"Arnés y cinturón para el coche",
    d:"Que disfrute del viaje bien sujeto: se engancha al cinturón del coche y va más seguro.", q:"cinturon seguridad perro coche arnes"},
-  {cat:"Paseo y viaje", emoji:"📍", etq:"Que no se pierda", t:"Funda para localizador en el collar",
+  {cat:"Paseo y viaje", svg:"localizador", etq:"Que no se pierda", t:"Funda para localizador en el collar",
    d:"Para llevar un localizador (tipo AirTag) bien sujeto al collar y saber dónde está si se escapa.", q:"funda airtag collar perro"},
   {cat:"Cuidado", img:"playa", etq:"Secado exprés", t:"Albornoz de microfibra para perros",
    d:"Para secarlo después del baño o la playa antes de que se sacuda justo a tu lado 💦", q:"albornoz microfibra perro", v:"https://www.facebook.com/reel/2244055349507297"},
-  {cat:"Cuidado", emoji:"🐾", etq:"Patas limpias", t:"Limpiador de patas",
+  {cat:"Cuidado", svg:"patas", etq:"Patas limpias", t:"Limpiador de patas",
    d:"Un vaso con cerdas suaves: metes la pata, giras y sale limpia. Adiós a las huellas de barro en casa.", q:"limpiador patas perro"},
   {cat:"Cuidado", img:"te-quiero", etq:"Mimos y pelo", t:"Guante quitapelo",
    d:"Lo cepillas mientras lo acaricias: menos pelo en el sofá y un rato de mimos que le encanta.", q:"guante quitapelo perro"},
@@ -229,7 +229,9 @@ const PERFIL = {
   "Guante quitapelo":{e:"cam",g:["mimos"]},
 };
 const enlace = q => "https://www.amazon.es/s?k=" + encodeURIComponent(q) + "&tag=" + TAG;
-const foto = (p, nav) => p.img
+const foto = (p, nav) => p.svg
+  ? `<img src="img/prod/${p.svg}.svg" alt="${p.t}" loading="lazy" width="400" height="500">`
+  : p.img
   ? `<img src="img/${p.img}.webp" alt="${p.t}" loading="lazy" width="540" height="675">`
   : `<div class="emoji${nav ? " nav" : ""}" role="img" aria-label="${p.t}">${p.emoji}<span>${p.etq}</span></div>`;
 const tarjeta = (p, nav) => `
