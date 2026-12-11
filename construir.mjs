@@ -8,14 +8,16 @@ const esc = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(
 const enlace = p => p.asin ? `https://www.amazon.es/dp/${p.asin}?tag=${TAG}` : `https://www.amazon.es/s?k=${encodeURIComponent(p.q)}&tag=${TAG}`;
 
 const tarjeta = (p, nav) => `<article class="card" data-cat="${esc(p.cat)}" id="${nav ? 'n-' : ''}${p.id}">
-  <div class="foto oficial"><img src="img/${p.img}" alt="${esc(p.alt)}" loading="lazy" width="600" height="750">${nav ? '<span class="chip">🎄 Regalo</span>' : ''}${p.fav ? '<span class="fav">❤️ Favorito del canal</span>' : ''}</div>
+  <div class="foto${p.amb ? '' : ' oficial'}">${p.amb
+    ? `<img class="amb" src="img/${p.amb}" alt="${esc(p.alt)} en uso" loading="lazy" width="600" height="800"><img class="mini" src="img/${p.img}" alt="${esc(p.alt)}" loading="lazy" width="200" height="200">`
+    : `<img src="img/${p.img}" alt="${esc(p.alt)}" loading="lazy" width="600" height="750">`}${nav ? '<span class="chip">🎄 Regalo</span>' : ''}${p.fav ? '<span class="fav">❤️ Favorito del canal</span>' : ''}</div>
   <div class="txt">
     <span class="etq">${esc(p.etq)}</span>
     <h3>${esc(p.t)}</h3>
     ${p.marca ? `<div class="marca-p">Marca: ${esc(p.marca)}</div>` : ''}
     <p>${esc(p.d)}</p>
     <ul class="puntos">${p.puntos.map(x => `<li>${esc(x)}</li>`).join('')}</ul>
-    <a class="ver" href="${enlace(p)}" target="_blank" rel="nofollow sponsored noopener">Ver precio en Amazon →</a>
+    <a class="ver" href="${enlace(p)}" target="_blank" rel="nofollow sponsored noopener">Ver precio en Amazon →<small>Opiniones reales · envío rápido</small></a>
     ${p.v ? `<a class="video" href="${p.v}" target="_blank" rel="noopener">▶ Sale en este vídeo</a>` : ''}
   </div>
 </article>`;
@@ -27,6 +29,7 @@ const pon = (marca, contenido) => {
   html = html.replace(re, `$1\n${contenido}\n$2`);
 };
 pon('NAVIDAD', productos.filter(p => p.nav).map(p => tarjeta(p, true)).join('\n'));
+pon('MOSAICO', productos.slice(0, 4).map(p => `<img src="img/${p.amb || p.img}" alt="" width="300" height="300">`).join(''));
 pon('PRODUCTOS', productos.map(p => tarjeta(p, false)).join('\n'));
 // datos para el test «¿Qué le regalo?» (usa el mismo HTML de la tarjeta)
 pon('DATOS', `<script type="application/json" id="datos">${JSON.stringify(productos.map(p => ({ id: p.id, t: p.t, e: p.e, g: p.g, fav: !!p.fav, nav: !!p.nav, html: tarjeta(p, false) }))).replace(/</g, '\\u003c')}</script>`);

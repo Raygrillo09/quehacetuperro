@@ -23,171 +23,126 @@
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"ItemList","name":"Productos para perros recomendados por ¿Qué hace tu perro?","itemListElement":[{"@type":"ListItem","position":1,"url":"https://raygrillo09.github.io/quehacetuperro/#secador","name":"Secador expulsador para perros Artero Sonic","image":"https://raygrillo09.github.io/quehacetuperro/img/oficial/artero.webp"},{"@type":"ListItem","position":2,"url":"https://raygrillo09.github.io/quehacetuperro/#kong","name":"KONG Classic: juguete rellenable de premios","image":"https://raygrillo09.github.io/quehacetuperro/img/oficial/kong.webp"},{"@type":"ListItem","position":3,"url":"https://raygrillo09.github.io/quehacetuperro/#chuckit","name":"Lanzador de pelotas Chuckit! Sport con pelota","image":"https://raygrillo09.github.io/quehacetuperro/img/oficial/chuckit.webp"},{"@type":"ListItem","position":4,"url":"https://raygrillo09.github.io/quehacetuperro/#arnes","name":"Arnés Julius-K9 IDC Power","image":"https://raygrillo09.github.io/quehacetuperro/img/oficial/julius.webp"},{"@type":"ListItem","position":5,"url":"https://raygrillo09.github.io/quehacetuperro/#furminator","name":"Cepillo FURminator deShedding (perro grande, pelo corto)","image":"https://raygrillo09.github.io/quehacetuperro/img/oficial/furminator.webp"},{"@type":"ListItem","position":6,"url":"https://raygrillo09.github.io/quehacetuperro/#champu","name":"Champú para perros Menforsan con avena","image":"https://raygrillo09.github.io/quehacetuperro/img/oficial/menforsan.webp"}]}</script>
 <!--/LD-->
 <style>
-:root{--azul:#3f78ab;--azul-osc:#2c5a85;--amarillo:#ffd23f;--crema:#fff8ec;--tinta:#2a2320;--suave:#6f625a;--rojo:#e0393e;--verde:#1f7a4d}
+:root{--azul:#2f6b9e;--azul-osc:#1f4d75;--amarillo:#ffd23f;--naranja:#ff8a00;--naranja-osc:#e07400;--crema:#fbf6ee;--tinta:#1f1a17;--suave:#6b6058;--linea:#ece3d6;--rojo:#d93a3a;--verde:#1f8a55}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
-body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--crema);color:var(--tinta);line-height:1.5}
+body{font-family:"Nunito","Segoe UI",system-ui,-apple-system,Roboto,sans-serif;background:var(--crema);color:var(--tinta);line-height:1.5;-webkit-font-smoothing:antialiased}
 a{color:inherit}
-header{background:var(--azul);color:#fff;padding:26px 18px 30px;text-align:center}
-.logo{width:84px;height:84px;border-radius:50%;border:4px solid var(--amarillo);background:#fff;object-fit:cover}
-.marca{font-weight:900;font-size:14px;letter-spacing:.5px;color:var(--amarillo);margin-top:6px;text-transform:uppercase}
-h1{font-size:clamp(27px,7vw,44px);line-height:1.1;margin:8px auto 10px;max-width:720px;font-weight:900}
-.sub{max-width:560px;margin:0 auto;opacity:.93;font-size:16.5px}
-.botones{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:16px}
-.btn{display:inline-block;background:var(--amarillo);color:var(--tinta);font-weight:800;text-decoration:none;padding:11px 18px;border-radius:999px;border:0;font-size:15px;cursor:pointer}
-.btn.claro{background:rgba(255,255,255,.16);color:#fff}
-.confianza{display:flex;gap:8px 18px;justify-content:center;flex-wrap:wrap;margin-top:16px;font-size:13.5px;opacity:.95}
-main{max-width:1080px;margin:0 auto;padding:22px 16px 40px}
-.navidad{background:linear-gradient(135deg,#b3202a,#7d1219);color:#fff;border-radius:20px;padding:18px 18px 20px;margin-bottom:26px}
-.navidad h2{font-size:23px;line-height:1.2}
-.navidad .sub2{opacity:.9;font-size:15px;margin:4px 0 14px}
-.filtros{display:flex;gap:8px;overflow-x:auto;padding-bottom:6px;margin-bottom:16px;scrollbar-width:none;position:sticky;top:0;background:var(--crema);padding-top:8px;z-index:5}
+img{max-width:100%}
+.cuenta{background:var(--tinta);color:#fff;text-align:center;font-weight:700;font-size:13.5px;padding:8px 14px}
+.cuenta b{color:var(--amarillo)}.cuenta small{opacity:.75;font-weight:600}
+.barra{position:sticky;top:0;z-index:30;background:rgba(251,246,238,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--linea)}
+.barra .in{max-width:1120px;margin:0 auto;display:flex;align-items:center;gap:10px;padding:9px 16px}
+.barra img{width:36px;height:36px;border-radius:50%;border:2px solid var(--amarillo)}
+.barra b{font-weight:900;font-size:16px}
+.barra nav{margin-left:auto;display:flex;gap:6px}
+.barra nav a{text-decoration:none;font-weight:800;font-size:14px;padding:7px 12px;border-radius:999px}
+.barra nav a:hover{background:#fff}
+.barra nav a.cta{background:var(--naranja);color:#fff}
+header.hero{max-width:1120px;margin:0 auto;padding:34px 16px 18px;display:grid;grid-template-columns:1.1fr .9fr;gap:28px;align-items:center}
+.hero .pill{display:inline-block;background:#fff;border:1px solid var(--linea);font-weight:800;font-size:13px;padding:5px 12px;border-radius:999px;color:var(--azul)}
+h1{font-size:clamp(30px,5.2vw,52px);line-height:1.05;margin:12px 0 12px;font-weight:900;letter-spacing:-.5px}
+h1 span{color:var(--naranja)}
+.sub{font-size:17px;color:var(--suave);max-width:560px}
+.botones{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
+.btn{display:inline-flex;align-items:center;gap:6px;background:var(--naranja);color:#fff;font-weight:900;text-decoration:none;padding:13px 20px;border-radius:14px;border:0;font-size:15.5px;cursor:pointer;box-shadow:0 6px 16px rgba(255,138,0,.28);transition:transform .15s,background .15s}
+.btn:hover{background:var(--naranja-osc);transform:translateY(-1px)}
+.btn.claro{background:#fff;color:var(--tinta);box-shadow:none;border:2px solid var(--linea)}
+.confianza{display:flex;gap:8px 16px;flex-wrap:wrap;margin-top:18px;font-size:14px;font-weight:700;color:var(--suave)}
+.confianza span::before{content:"✓ ";color:var(--verde);font-weight:900}
+.mosaico{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.mosaico img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:18px;background:#fff;box-shadow:0 10px 26px rgba(60,40,20,.12)}
+.mosaico img:nth-child(2){transform:translateY(18px)}.mosaico img:nth-child(3){transform:translateY(-6px)}.mosaico img:nth-child(4){transform:translateY(12px)}
+main{max-width:1120px;margin:0 auto;padding:10px 16px 40px}
+section{margin-top:34px}
+.titulo{display:flex;align-items:end;justify-content:space-between;gap:12px;margin-bottom:14px}
+.titulo h2{font-size:clamp(22px,3.4vw,30px);font-weight:900;letter-spacing:-.3px;line-height:1.15}
+.titulo p{color:var(--suave);font-size:15px}
+.filtros{display:flex;gap:8px;overflow-x:auto;padding:6px 0 10px;margin-bottom:8px;scrollbar-width:none}
 .filtros::-webkit-scrollbar{display:none}
-.filtros button{flex:none;border:2px solid var(--azul);background:#fff;color:var(--azul);font-weight:700;font-size:15px;padding:7px 14px;border-radius:999px;cursor:pointer}
-.filtros button.on{background:var(--azul);color:#fff}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:18px}
-.card{background:#fff;border-radius:18px;overflow:hidden;box-shadow:0 4px 16px rgba(60,40,20,.08);display:flex;flex-direction:column;color:var(--tinta)}
-.foto{position:relative;aspect-ratio:4/5;background:#f1e6d6}
-.foto img{width:100%;height:100%;object-fit:cover;display:block}
-.emoji{width:100%;height:100%;display:flex;align-items:center;justify-content:center;font-size:84px;background:linear-gradient(160deg,#ffe9a8,#ffd0b5)}
-.emoji.nav{background:linear-gradient(160deg,#ffe0e0,#d8f0df)}
-.chip{position:absolute;left:10px;top:10px;background:var(--amarillo);color:var(--tinta);font-size:11.5px;font-weight:800;padding:3px 9px;border-radius:999px}
-.card .txt{padding:14px 16px 16px;display:flex;flex-direction:column;gap:6px;flex:1}
-.etq{font-size:12px;font-weight:800;color:var(--rojo);text-transform:uppercase;letter-spacing:.4px}
-.card h3{font-size:19px;line-height:1.2}
-.card p{color:var(--suave);font-size:15px;flex:1}
-.ver{margin-top:6px;text-align:center;background:var(--azul);color:#fff;font-weight:800;text-decoration:none;padding:11px;border-radius:12px}
-.ver:hover{background:var(--azul-osc)}
-.video{font-size:13.5px;text-align:center;color:var(--azul);font-weight:700;text-decoration:none}
+.filtros button{flex:none;border:2px solid var(--linea);background:#fff;color:var(--tinta);font-weight:800;font-size:14.5px;padding:8px 15px;border-radius:999px;cursor:pointer}
+.filtros button.on{background:var(--tinta);border-color:var(--tinta);color:#fff}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:20px}
+.card{background:#fff;border-radius:20px;overflow:hidden;border:1px solid var(--linea);display:flex;flex-direction:column;transition:transform .18s,box-shadow .18s}
+.card:hover{transform:translateY(-3px);box-shadow:0 14px 30px rgba(60,40,20,.12)}
+.foto{position:relative;aspect-ratio:4/5;background:#fff;overflow:hidden}
+.foto img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .35s}
+.card:hover .foto img.amb{transform:scale(1.04)}
+.foto.oficial img{object-fit:contain;padding:6%}
+.foto .mini{position:absolute;right:10px;bottom:10px;width:30%;aspect-ratio:1;object-fit:contain;background:#fff;border-radius:12px;padding:4px;box-shadow:0 4px 12px rgba(0,0,0,.18);border:2px solid #fff;transition:none}
+.chip{position:absolute;left:10px;top:10px;background:var(--rojo);color:#fff;font-size:11.5px;font-weight:900;padding:4px 10px;border-radius:999px}
+.fav{position:absolute;right:10px;top:10px;background:#fff;color:var(--rojo);font-size:11.5px;font-weight:900;padding:4px 10px;border-radius:999px;box-shadow:0 2px 8px rgba(0,0,0,.15)}
+.card .txt{padding:15px 16px 16px;display:flex;flex-direction:column;gap:6px;flex:1}
+.etq{font-size:11.5px;font-weight:900;color:var(--naranja-osc);text-transform:uppercase;letter-spacing:.6px}
+.card h3{font-size:18.5px;line-height:1.2;font-weight:900}
+.marca-p{display:inline-block;align-self:flex-start;font-size:12px;font-weight:800;color:var(--azul);background:#eef4fa;padding:2px 9px;border-radius:999px}
+.card p{color:var(--suave);font-size:14.5px}
+.puntos{list-style:none;margin:2px 0 8px;font-size:14px;flex:1}
+.puntos li{padding-left:22px;position:relative;margin:3px 0}
+.puntos li::before{content:"✓";position:absolute;left:0;top:0;color:#fff;background:var(--verde);width:16px;height:16px;border-radius:50%;font-size:10.5px;font-weight:900;display:flex;align-items:center;justify-content:center;margin-top:2px}
+.ver{text-align:center;background:var(--naranja);color:#fff;font-weight:900;text-decoration:none;padding:12px;border-radius:12px;font-size:15.5px;box-shadow:0 5px 14px rgba(255,138,0,.25)}
+.ver:hover{background:var(--naranja-osc)}
+.ver small{display:block;font-weight:700;font-size:11.5px;opacity:.9}
+.video{font-size:13.5px;text-align:center;color:var(--azul);font-weight:800;text-decoration:none;margin-top:2px}
 .video:hover{text-decoration:underline}
-.compartir{background:#fff;border-radius:18px;padding:18px;margin-top:28px;text-align:center;box-shadow:0 4px 16px rgba(60,40,20,.06)}
-.compartir h2{font-size:20px;margin-bottom:4px}
-.compartir p{color:var(--suave);margin-bottom:12px}
-.wa{background:#25d366;color:#fff}
-footer{background:#efe4d3;color:var(--suave);font-size:14px;text-align:center;padding:26px 18px 34px}
-footer p{max-width:640px;margin:6px auto}
-.cuenta{background:var(--amarillo);color:var(--tinta);text-align:center;font-weight:800;font-size:14.5px;padding:9px 14px}
-.cuenta small{font-weight:600;opacity:.8}
-.quiz{background:#fff;border-radius:20px;padding:20px 18px;margin-bottom:26px;box-shadow:0 6px 22px rgba(60,40,20,.10);border:3px solid var(--amarillo)}
-.quiz h2{font-size:23px;line-height:1.2}
-.quiz .sub2{color:var(--suave);margin:4px 0 12px}
-.preg{font-weight:800;margin:12px 0 8px}
+.navidad{background:linear-gradient(135deg,#fff 0%,#fff4f1 100%);border:2px solid #f6d6d1;border-radius:24px;padding:22px 18px}
+.navidad .titulo h2 span{color:var(--rojo)}
+.quiz{background:var(--tinta);color:#fff;border-radius:24px;padding:24px 20px}
+.quiz h2{font-size:clamp(22px,3.4vw,30px);font-weight:900}
+.quiz .sub2{opacity:.8;margin:4px 0 12px}
+.preg{font-weight:900;margin:14px 0 8px}
 .ops{display:flex;flex-wrap:wrap;gap:8px}
-.ops button{border:2px solid #e8dccb;background:var(--crema);font-size:15px;font-weight:700;padding:9px 13px;border-radius:14px;cursor:pointer;color:var(--tinta)}
-.ops button.on{border-color:var(--azul);background:var(--azul);color:#fff}
-#resQuiz{margin-top:16px}
-#resQuiz h3{font-size:18px;margin-bottom:10px}
-.fav{position:absolute;right:10px;top:10px;background:#fff;color:var(--rojo);font-size:11.5px;font-weight:800;padding:3px 9px;border-radius:999px;box-shadow:0 2px 6px rgba(0,0,0,.15)}
-.emoji{flex-direction:column;gap:8px;background-image:radial-gradient(rgba(255,255,255,.55) 2px,transparent 2.5px),linear-gradient(160deg,#ffe9a8,#ffd0b5);background-size:22px 22px,100% 100%}
-.emoji.nav{background-image:radial-gradient(rgba(255,255,255,.7) 2px,transparent 2.5px),linear-gradient(160deg,#ffd9d9,#cfeedd)}
-.emoji span{font-size:13px;font-weight:800;color:var(--tinta);background:rgba(255,255,255,.75);padding:3px 10px;border-radius:999px}
-.faq{margin-top:28px}
-.faq h2{font-size:22px;margin-bottom:10px;text-align:center}
-.faq details{background:#fff;border-radius:14px;padding:13px 16px;margin-bottom:9px;box-shadow:0 3px 10px rgba(60,40,20,.05)}
-.faq summary{font-weight:800;cursor:pointer}
+.ops button{border:2px solid rgba(255,255,255,.2);background:rgba(255,255,255,.06);font-size:15px;font-weight:800;padding:10px 14px;border-radius:14px;cursor:pointer;color:#fff}
+.ops button.on{border-color:var(--amarillo);background:var(--amarillo);color:var(--tinta)}
+#resQuiz{margin-top:16px}#resQuiz h3{font-size:19px;margin-bottom:12px}
+#resQuiz .card{color:var(--tinta)}
+.faq h2{font-size:clamp(22px,3.4vw,30px);font-weight:900;margin-bottom:12px}
+.faq details{background:#fff;border:1px solid var(--linea);border-radius:14px;padding:14px 16px;margin-bottom:9px}
+.faq summary{font-weight:900;cursor:pointer}
 .faq details p{color:var(--suave);margin-top:7px}
+.compartir{background:#fff;border:1px solid var(--linea);border-radius:24px;padding:22px;text-align:center}
+.compartir h2{font-size:22px;font-weight:900;margin-bottom:4px}
+.compartir p{color:var(--suave);margin-bottom:12px}
+.compartir .botones{justify-content:center}
+.wa{background:#25d366!important;box-shadow:none!important}
+footer{border-top:1px solid var(--linea);color:var(--suave);font-size:13.5px;text-align:center;padding:26px 18px 34px;margin-top:30px}
+footer p{max-width:680px;margin:6px auto}
 .fija{display:none}
+@media (max-width:820px){header.hero{grid-template-columns:1fr;padding-top:18px}.mosaico{grid-template-columns:repeat(4,1fr);gap:8px}.mosaico img{border-radius:12px;height:auto;aspect-ratio:1}.mosaico img:nth-child(n){transform:none}.barra nav a:not(.cta){display:none}.barra b{font-size:14px;white-space:nowrap}}
 @media (max-width:560px){
- .fija{display:block;position:fixed;left:12px;right:12px;bottom:12px;z-index:20;text-align:center;background:var(--rojo);color:#fff;font-weight:800;text-decoration:none;padding:13px;border-radius:999px;box-shadow:0 6px 18px rgba(0,0,0,.25)}
+ .fija{display:block;position:fixed;left:12px;right:12px;bottom:12px;z-index:20;text-align:center;background:var(--naranja);color:#fff;font-weight:900;text-decoration:none;padding:14px;border-radius:14px;box-shadow:0 8px 20px rgba(0,0,0,.25)}
  footer{padding-bottom:84px}
- .fav{font-size:10px;right:7px;top:7px}
- .emoji span{font-size:11px}
  .grid{grid-template-columns:1fr 1fr;gap:12px}
  .card .txt{padding:10px 11px 12px;gap:4px}
- .card h3{font-size:15.5px}.card p{font-size:13px}.etq{font-size:10.5px}
- .ver{font-size:13.5px;padding:9px 6px}.video{font-size:12px}
- .emoji{font-size:62px}.chip{font-size:10px;left:7px;top:7px}
- .navidad{padding:16px 12px 14px}.navidad h2{font-size:20px}
+ .card h3{font-size:15px}.card p{display:none}.puntos{font-size:12.5px}.etq{font-size:10px}
+ .ver{font-size:13.5px;padding:10px 6px}.ver small{display:none}.video{font-size:12px}
+ .chip,.fav{font-size:10px;padding:3px 8px}.fav{right:7px;top:7px}.chip{left:7px;top:7px}
 }
-.foto.oficial{background:#fff}
-.foto.oficial img{object-fit:contain;background:#fff}
-.marca-p{font-size:13px;color:var(--suave);margin:-2px 0 6px}
-.puntos{margin:6px 0 10px 18px;font-size:14px;color:var(--suave)}
-.puntos li{margin:2px 0}
 </style>
 </head>
 <body>
 <div class="cuenta" id="cuenta"></div>
-<header>
-  <img class="logo" src="img/logo.png" alt="Logo de ¿Qué hace tu perro?" width="84" height="84">
-  <div class="marca">¿Qué hace tu perro?</div>
-  <h1>Productos para perros que de verdad funcionan 🐾</h1>
-  <p class="sub">Secador Artero, KONG, Chuckit!, arnés Julius-K9, FURminator y regalos de Navidad: productos reales de Amazon que encajan con nuestros vídeos. Cosas útiles, sin tonterías caras que acaban olvidadas en una esquina 😂.</p>
-  <div class="botones">
-    <a class="btn" href="#quiz">🎁 Encuentra su regalo</a>
-    <a class="btn claro" href="#navidad">Navidad</a>
-    <a class="btn claro" href="#productos">Ver todo</a>
+<div class="barra"><div class="in"><img src="img/logo.png" alt="" width="36" height="36"><b>¿Qué hace tu perro?</b>
+  <nav><a href="#productos">Productos</a><a href="#navidad">Navidad</a><a class="cta" href="#quiz">🎁 ¿Qué le regalo?</a></nav></div></div>
+<header class="hero">
+  <div>
+    <span class="pill">🐾 La tienda del canal ¿Qué hace tu perro?</span>
+    <h1>Productos para perros que <span>de verdad funcionan</span></h1>
+    <p class="sub">Marcas de confianza como KONG, Chuckit!, Julius-K9, FURminator o Artero: lo que usan las peluquerías y los adiestradores, elegido por nosotros y que compras en Amazon.</p>
+    <div class="botones">
+      <a class="btn" href="#productos">Ver los productos →</a>
+      <a class="btn claro" href="#quiz">🎁 Encuentra su regalo</a>
+    </div>
+    <div class="confianza"><span>Compra segura en Amazon</span><span>Mismo precio para ti</span><span>Envío rápido con Prime</span></div>
   </div>
-  <div class="confianza"><span>✔️ Se compra en Amazon</span><span>✔️ Mismo precio para ti</span><span>✔️ Marcas con miles de opiniones</span></div>
+  <div class="mosaico" aria-hidden="true"><!--MOSAICO-->
+<img src="img/oficial/artero.webp" alt="" width="300" height="300"><img src="img/oficial/kong.webp" alt="" width="300" height="300"><img src="img/oficial/chuckit.webp" alt="" width="300" height="300"><img src="img/oficial/julius.webp" alt="" width="300" height="300">
+<!--/MOSAICO--></div>
 </header>
 
 <main>
-  <section class="quiz" id="quiz">
-    <h2>🐶 ¿Qué le regalo a mi perro?</h2>
-    <p class="sub2">Contesta 2 preguntas y te decimos lo que mejor le va. Tardas 10 segundos.</p>
-    <div class="preg">1. ¿Cómo es tu perro?</div>
-    <div class="ops" id="opsEdad"></div>
-    <div class="preg">2. ¿Qué es lo que más le gusta?</div>
-    <div class="ops" id="opsGusto"></div>
-    <div id="resQuiz"></div>
-  </section>
-
-  <section class="navidad" id="navidad">
-    <h2>🎄 Regalos de Navidad para tu perro</h2>
-    <p class="sub2">Él también se porta bien todo el año (más o menos 😇). Ideas para que tenga su regalo bajo el árbol.</p>
-    <div class="grid" id="gridNavidad"><!--NAVIDAD-->
-<article class="card" data-cat="Juguetes" id="n-kong">
-  <div class="foto oficial"><img src="img/oficial/kong.webp" alt="Juguete KONG Classic rojo de goma" loading="lazy" width="600" height="750"><span class="chip">🎄 Regalo</span><span class="fav">❤️ Favorito del canal</span></div>
-  <div class="txt">
-    <span class="etq">El que sí le dura</span>
-    <h3>KONG Classic: juguete rellenable de premios</h3>
-    <div class="marca-p">Marca: KONG</div>
-    <p>El juguete carísimo lo olvida en 5 minutos… este no, porque lleva premio dentro. Goma natural muy resistente: lo rellenas de premios o paté y se entretiene un buen rato.</p>
-    <ul class="puntos"><li>Goma natural resistente</li><li>Se rellena de premios o paté</li><li>Tallas de S a XXL en Amazon</li></ul>
-    <a class="ver" href="https://www.amazon.es/dp/B0002AR15U?tag=5chollostech-21" target="_blank" rel="nofollow sponsored noopener">Ver precio en Amazon →</a>
-    <a class="video" href="https://www.facebook.com/reel/1534102212160071" target="_blank" rel="noopener">▶ Sale en este vídeo</a>
-  </div>
-</article>
-<article class="card" data-cat="Juguetes" id="n-chuckit">
-  <div class="foto oficial"><img src="img/oficial/chuckit.webp" alt="Lanzador de pelotas Chuckit! Sport azul con pelota" loading="lazy" width="600" height="750"><span class="chip">🎄 Regalo</span><span class="fav">❤️ Favorito del canal</span></div>
-  <div class="txt">
-    <span class="etq">Para jugar contigo</span>
-    <h3>Lanzador de pelotas Chuckit! Sport con pelota</h3>
-    <div class="marca-p">Marca: Chuckit!</div>
-    <p>Lanza la pelota el doble de lejos y la recoges sin mancharte las manos de babas. El plan favorito de cualquier perro: jugar con su persona.</p>
-    <ul class="puntos"><li>Incluye una pelota</li><li>Recoge la pelota sin agacharte</li><li>El más vendido de su categoría</li></ul>
-    <a class="ver" href="https://www.amazon.es/dp/B000PKWKMQ?tag=5chollostech-21" target="_blank" rel="nofollow sponsored noopener">Ver precio en Amazon →</a>
-    <a class="video" href="https://www.facebook.com/reel/1330754705859091" target="_blank" rel="noopener">▶ Sale en este vídeo</a>
-  </div>
-</article>
-<article class="card" data-cat="Paseo y viaje" id="n-arnes">
-  <div class="foto oficial"><img src="img/oficial/julius.webp" alt="Arnés Julius-K9 IDC Power rojo para perros" loading="lazy" width="600" height="750"><span class="chip">🎄 Regalo</span></div>
-  <div class="txt">
-    <span class="etq">El arnés de los profesionales</span>
-    <h3>Arnés Julius-K9 IDC Power</h3>
-    <div class="marca-p">Marca: Julius-K9</div>
-    <p>El arnés que usan adiestradores y perros de rescate: robusto, con asa para sujetarlo y tiras reflectantes. No aprieta el cuello aunque tire.</p>
-    <ul class="puntos"><li>Asa para sujetarlo al momento</li><li>Reflectante para la noche</li><li>Muchas tallas (elige la tuya en Amazon)</li></ul>
-    <a class="ver" href="https://www.amazon.es/dp/B004IEJF82?tag=5chollostech-21" target="_blank" rel="nofollow sponsored noopener">Ver precio en Amazon →</a>
-    <a class="video" href="https://www.facebook.com/reel/1798254801407149" target="_blank" rel="noopener">▶ Sale en este vídeo</a>
-  </div>
-</article>
-<article class="card" data-cat="Cuidado" id="n-furminator">
-  <div class="foto oficial"><img src="img/oficial/furminator.webp" alt="Cepillo FURminator deShedding azul para perros" loading="lazy" width="600" height="750"><span class="chip">🎄 Regalo</span></div>
-  <div class="txt">
-    <span class="etq">Adiós al pelo en el sofá</span>
-    <h3>Cepillo FURminator deShedding (perro grande, pelo corto)</h3>
-    <div class="marca-p">Marca: FURminator</div>
-    <p>Quita el pelo muerto de debajo antes de que acabe en tu sofá y en tu ropa. Con un botón suelta todo el pelo recogido.</p>
-    <ul class="puntos"><li>Botón para soltar el pelo</li><li>Hay tallas y versión pelo largo</li><li>Uso 1-2 veces por semana</li></ul>
-    <a class="ver" href="https://www.amazon.es/dp/B07NSL5MD8?tag=5chollostech-21" target="_blank" rel="nofollow sponsored noopener">Ver precio en Amazon →</a>
-    
-  </div>
-</article>
-<!--/NAVIDAD--></div>
-  </section>
-
   <section id="productos">
+    <div class="titulo"><div><h2>Los favoritos del canal</h2><p>Probados por miles de perros (y sus dueños) en Amazon.</p></div></div>
     <div class="filtros" id="filtros"></div>
     <div class="grid" id="grid"><!--PRODUCTOS-->
 <article class="card" data-cat="Cuidado" id="secador">
@@ -195,10 +150,10 @@ footer p{max-width:640px;margin:6px auto}
   <div class="txt">
     <span class="etq">Secado en minutos</span>
     <h3>Secador expulsador para perros Artero Sonic</h3>
-    <div class="marca-p">Marca: Artero (marca española de peluquería canina)</div>
+    <div class="marca-p">Marca: Artero</div>
     <p>El que usan en las peluquerías caninas: expulsa el agua y seca en minutos, sin que tu perro se quede húmedo horas (ni se sacuda en tu sofá 💦).</p>
     <ul class="puntos"><li>Motor potente y ligero</li><li>Manguera con boquillas intercambiables</li><li>Para perros de pelo corto y largo</li></ul>
-    <a class="ver" href="https://www.amazon.es/s?k=Artero%20Sonic%20secador%20expulsador%20perros&tag=5chollostech-21" target="_blank" rel="nofollow sponsored noopener">Ver precio en Amazon →</a>
+    <a class="ver" href="https://www.amazon.es/s?k=Artero%20Sonic%20secador%20expulsador%20perros&tag=5chollostech-21" target="_blank" rel="nofollow sponsored noopener">Ver precio en Amazon →<small>Opiniones reales · envío rápido</small></a>
     <a class="video" href="https://www.facebook.com/reel/1645570873924637" target="_blank" rel="noopener">▶ Sale en este vídeo</a>
   </div>
 </article>
@@ -210,7 +165,7 @@ footer p{max-width:640px;margin:6px auto}
     <div class="marca-p">Marca: KONG</div>
     <p>El juguete carísimo lo olvida en 5 minutos… este no, porque lleva premio dentro. Goma natural muy resistente: lo rellenas de premios o paté y se entretiene un buen rato.</p>
     <ul class="puntos"><li>Goma natural resistente</li><li>Se rellena de premios o paté</li><li>Tallas de S a XXL en Amazon</li></ul>
-    <a class="ver" href="https://www.amazon.es/dp/B0002AR15U?tag=5chollostech-21" target="_blank" rel="nofollow sponsored noopener">Ver precio en Amazon →</a>
+    <a class="ver" href="https://www.amazon.es/dp/B0002AR15U?tag=5chollostech-21" target="_blank" rel="nofollow sponsored noopener">Ver precio en Amazon →<small>Opiniones reales · envío rápido</small></a>
     <a class="video" href="https://www.facebook.com/reel/1534102212160071" target="_blank" rel="noopener">▶ Sale en este vídeo</a>
   </div>
 </article>
@@ -222,7 +177,7 @@ footer p{max-width:640px;margin:6px auto}
     <div class="marca-p">Marca: Chuckit!</div>
     <p>Lanza la pelota el doble de lejos y la recoges sin mancharte las manos de babas. El plan favorito de cualquier perro: jugar con su persona.</p>
     <ul class="puntos"><li>Incluye una pelota</li><li>Recoge la pelota sin agacharte</li><li>El más vendido de su categoría</li></ul>
-    <a class="ver" href="https://www.amazon.es/dp/B000PKWKMQ?tag=5chollostech-21" target="_blank" rel="nofollow sponsored noopener">Ver precio en Amazon →</a>
+    <a class="ver" href="https://www.amazon.es/dp/B000PKWKMQ?tag=5chollostech-21" target="_blank" rel="nofollow sponsored noopener">Ver precio en Amazon →<small>Opiniones reales · envío rápido</small></a>
     <a class="video" href="https://www.facebook.com/reel/1330754705859091" target="_blank" rel="noopener">▶ Sale en este vídeo</a>
   </div>
 </article>
@@ -234,7 +189,7 @@ footer p{max-width:640px;margin:6px auto}
     <div class="marca-p">Marca: Julius-K9</div>
     <p>El arnés que usan adiestradores y perros de rescate: robusto, con asa para sujetarlo y tiras reflectantes. No aprieta el cuello aunque tire.</p>
     <ul class="puntos"><li>Asa para sujetarlo al momento</li><li>Reflectante para la noche</li><li>Muchas tallas (elige la tuya en Amazon)</li></ul>
-    <a class="ver" href="https://www.amazon.es/dp/B004IEJF82?tag=5chollostech-21" target="_blank" rel="nofollow sponsored noopener">Ver precio en Amazon →</a>
+    <a class="ver" href="https://www.amazon.es/dp/B004IEJF82?tag=5chollostech-21" target="_blank" rel="nofollow sponsored noopener">Ver precio en Amazon →<small>Opiniones reales · envío rápido</small></a>
     <a class="video" href="https://www.facebook.com/reel/1798254801407149" target="_blank" rel="noopener">▶ Sale en este vídeo</a>
   </div>
 </article>
@@ -246,7 +201,7 @@ footer p{max-width:640px;margin:6px auto}
     <div class="marca-p">Marca: FURminator</div>
     <p>Quita el pelo muerto de debajo antes de que acabe en tu sofá y en tu ropa. Con un botón suelta todo el pelo recogido.</p>
     <ul class="puntos"><li>Botón para soltar el pelo</li><li>Hay tallas y versión pelo largo</li><li>Uso 1-2 veces por semana</li></ul>
-    <a class="ver" href="https://www.amazon.es/dp/B07NSL5MD8?tag=5chollostech-21" target="_blank" rel="nofollow sponsored noopener">Ver precio en Amazon →</a>
+    <a class="ver" href="https://www.amazon.es/dp/B07NSL5MD8?tag=5chollostech-21" target="_blank" rel="nofollow sponsored noopener">Ver precio en Amazon →<small>Opiniones reales · envío rápido</small></a>
     
   </div>
 </article>
@@ -258,12 +213,81 @@ footer p{max-width:640px;margin:6px auto}
     <div class="marca-p">Marca: Menforsan</div>
     <p>Champú suave para pieles secas o sensibles, para el día que le toca baño (aunque él diga que no 🛁).</p>
     <ul class="puntos"><li>Con avena para piel sensible</li><li>300 ml</li><li>Se puede usar a menudo</li></ul>
-    <a class="ver" href="https://www.amazon.es/dp/B073XQJ2LX?tag=5chollostech-21" target="_blank" rel="nofollow sponsored noopener">Ver precio en Amazon →</a>
+    <a class="ver" href="https://www.amazon.es/dp/B073XQJ2LX?tag=5chollostech-21" target="_blank" rel="nofollow sponsored noopener">Ver precio en Amazon →<small>Opiniones reales · envío rápido</small></a>
     <a class="video" href="https://www.facebook.com/reel/1645570873924637" target="_blank" rel="noopener">▶ Sale en este vídeo</a>
   </div>
 </article>
 <!--/PRODUCTOS--></div>
   </section>
+
+  <section class="navidad" id="navidad">
+    <div class="titulo"><div><h2>🎄 Regalos de <span>Navidad</span> para tu perro</h2><p>Él también se porta bien todo el año (más o menos 😇).</p></div></div>
+    <div class="grid" id="gridNavidad"><!--NAVIDAD-->
+<article class="card" data-cat="Juguetes" id="n-kong">
+  <div class="foto oficial"><img src="img/oficial/kong.webp" alt="Juguete KONG Classic rojo de goma" loading="lazy" width="600" height="750"><span class="chip">🎄 Regalo</span><span class="fav">❤️ Favorito del canal</span></div>
+  <div class="txt">
+    <span class="etq">El que sí le dura</span>
+    <h3>KONG Classic: juguete rellenable de premios</h3>
+    <div class="marca-p">Marca: KONG</div>
+    <p>El juguete carísimo lo olvida en 5 minutos… este no, porque lleva premio dentro. Goma natural muy resistente: lo rellenas de premios o paté y se entretiene un buen rato.</p>
+    <ul class="puntos"><li>Goma natural resistente</li><li>Se rellena de premios o paté</li><li>Tallas de S a XXL en Amazon</li></ul>
+    <a class="ver" href="https://www.amazon.es/dp/B0002AR15U?tag=5chollostech-21" target="_blank" rel="nofollow sponsored noopener">Ver precio en Amazon →<small>Opiniones reales · envío rápido</small></a>
+    <a class="video" href="https://www.facebook.com/reel/1534102212160071" target="_blank" rel="noopener">▶ Sale en este vídeo</a>
+  </div>
+</article>
+<article class="card" data-cat="Juguetes" id="n-chuckit">
+  <div class="foto oficial"><img src="img/oficial/chuckit.webp" alt="Lanzador de pelotas Chuckit! Sport azul con pelota" loading="lazy" width="600" height="750"><span class="chip">🎄 Regalo</span><span class="fav">❤️ Favorito del canal</span></div>
+  <div class="txt">
+    <span class="etq">Para jugar contigo</span>
+    <h3>Lanzador de pelotas Chuckit! Sport con pelota</h3>
+    <div class="marca-p">Marca: Chuckit!</div>
+    <p>Lanza la pelota el doble de lejos y la recoges sin mancharte las manos de babas. El plan favorito de cualquier perro: jugar con su persona.</p>
+    <ul class="puntos"><li>Incluye una pelota</li><li>Recoge la pelota sin agacharte</li><li>El más vendido de su categoría</li></ul>
+    <a class="ver" href="https://www.amazon.es/dp/B000PKWKMQ?tag=5chollostech-21" target="_blank" rel="nofollow sponsored noopener">Ver precio en Amazon →<small>Opiniones reales · envío rápido</small></a>
+    <a class="video" href="https://www.facebook.com/reel/1330754705859091" target="_blank" rel="noopener">▶ Sale en este vídeo</a>
+  </div>
+</article>
+<article class="card" data-cat="Paseo y viaje" id="n-arnes">
+  <div class="foto oficial"><img src="img/oficial/julius.webp" alt="Arnés Julius-K9 IDC Power rojo para perros" loading="lazy" width="600" height="750"><span class="chip">🎄 Regalo</span></div>
+  <div class="txt">
+    <span class="etq">El arnés de los profesionales</span>
+    <h3>Arnés Julius-K9 IDC Power</h3>
+    <div class="marca-p">Marca: Julius-K9</div>
+    <p>El arnés que usan adiestradores y perros de rescate: robusto, con asa para sujetarlo y tiras reflectantes. No aprieta el cuello aunque tire.</p>
+    <ul class="puntos"><li>Asa para sujetarlo al momento</li><li>Reflectante para la noche</li><li>Muchas tallas (elige la tuya en Amazon)</li></ul>
+    <a class="ver" href="https://www.amazon.es/dp/B004IEJF82?tag=5chollostech-21" target="_blank" rel="nofollow sponsored noopener">Ver precio en Amazon →<small>Opiniones reales · envío rápido</small></a>
+    <a class="video" href="https://www.facebook.com/reel/1798254801407149" target="_blank" rel="noopener">▶ Sale en este vídeo</a>
+  </div>
+</article>
+<article class="card" data-cat="Cuidado" id="n-furminator">
+  <div class="foto oficial"><img src="img/oficial/furminator.webp" alt="Cepillo FURminator deShedding azul para perros" loading="lazy" width="600" height="750"><span class="chip">🎄 Regalo</span></div>
+  <div class="txt">
+    <span class="etq">Adiós al pelo en el sofá</span>
+    <h3>Cepillo FURminator deShedding (perro grande, pelo corto)</h3>
+    <div class="marca-p">Marca: FURminator</div>
+    <p>Quita el pelo muerto de debajo antes de que acabe en tu sofá y en tu ropa. Con un botón suelta todo el pelo recogido.</p>
+    <ul class="puntos"><li>Botón para soltar el pelo</li><li>Hay tallas y versión pelo largo</li><li>Uso 1-2 veces por semana</li></ul>
+    <a class="ver" href="https://www.amazon.es/dp/B07NSL5MD8?tag=5chollostech-21" target="_blank" rel="nofollow sponsored noopener">Ver precio en Amazon →<small>Opiniones reales · envío rápido</small></a>
+    
+  </div>
+</article>
+<!--/NAVIDAD--></div>
+  </section>
+
+  <section class="quiz" id="quiz">
+    <h2>🐶 ¿Qué le regalo a mi perro?</h2>
+    <p class="sub2">Contesta 2 preguntas y te decimos lo que mejor le va. Tardas 10 segundos.</p>
+    <div class="preg">1. ¿Cómo es tu perro?</div>
+    <div class="ops" id="opsEdad"></div>
+    <div class="preg">2. ¿Qué es lo que más le gusta?</div>
+    <div class="ops" id="opsGusto"></div>
+    <div id="resQuiz"></div>
+  </section>
+  
+
+  
+
+  
 
   <section class="faq">
     <h2>Preguntas rápidas</h2>
@@ -290,10 +314,10 @@ footer p{max-width:640px;margin:6px auto}
   <p>Como Afiliado de Amazon, obtengo ingresos por las compras adscritas que cumplen los requisitos aplicables. A ti no te cuesta nada más: el precio es el mismo.</p>
   <p>Fotos de producto: de cada marca. Precios, envíos y disponibilidad los marca Amazon y pueden cambiar. Si tienes dudas sobre la salud o la comida de tu perro, consulta a tu veterinario.</p>
 </footer>
-<a class="fija" href="#quiz">🎁 ¿Qué le regalo? Descúbrelo aquí</a>
+<a class="fija" href="#productos">🛒 Ver los productos</a>
 
 <!--DATOS-->
-<script type="application/json" id="datos">[{"id":"secador","t":"Secador expulsador para perros Artero Sonic","e":"am","g":["pasear","mimos"],"fav":true,"nav":false,"html":"\u003carticle class=\"card\" data-cat=\"Cuidado\" id=\"secador\">\n  \u003cdiv class=\"foto oficial\">\u003cimg src=\"img/oficial/artero.webp\" alt=\"Secador expulsador para perros Artero Sonic de 1 motor\" loading=\"lazy\" width=\"600\" height=\"750\">\u003cspan class=\"fav\">❤️ Favorito del canal\u003c/span>\u003c/div>\n  \u003cdiv class=\"txt\">\n    \u003cspan class=\"etq\">Secado en minutos\u003c/span>\n    \u003ch3>Secador expulsador para perros Artero Sonic\u003c/h3>\n    \u003cdiv class=\"marca-p\">Marca: Artero (marca española de peluquería canina)\u003c/div>\n    \u003cp>El que usan en las peluquerías caninas: expulsa el agua y seca en minutos, sin que tu perro se quede húmedo horas (ni se sacuda en tu sofá 💦).\u003c/p>\n    \u003cul class=\"puntos\">\u003cli>Motor potente y ligero\u003c/li>\u003cli>Manguera con boquillas intercambiables\u003c/li>\u003cli>Para perros de pelo corto y largo\u003c/li>\u003c/ul>\n    \u003ca class=\"ver\" href=\"https://www.amazon.es/s?k=Artero%20Sonic%20secador%20expulsador%20perros&tag=5chollostech-21\" target=\"_blank\" rel=\"nofollow sponsored noopener\">Ver precio en Amazon →\u003c/a>\n    \u003ca class=\"video\" href=\"https://www.facebook.com/reel/1645570873924637\" target=\"_blank\" rel=\"noopener\">▶ Sale en este vídeo\u003c/a>\n  \u003c/div>\n\u003c/article>"},{"id":"kong","t":"KONG Classic: juguete rellenable de premios","e":"cam","g":["jugar","comer"],"fav":true,"nav":true,"html":"\u003carticle class=\"card\" data-cat=\"Juguetes\" id=\"kong\">\n  \u003cdiv class=\"foto oficial\">\u003cimg src=\"img/oficial/kong.webp\" alt=\"Juguete KONG Classic rojo de goma\" loading=\"lazy\" width=\"600\" height=\"750\">\u003cspan class=\"fav\">❤️ Favorito del canal\u003c/span>\u003c/div>\n  \u003cdiv class=\"txt\">\n    \u003cspan class=\"etq\">El que sí le dura\u003c/span>\n    \u003ch3>KONG Classic: juguete rellenable de premios\u003c/h3>\n    \u003cdiv class=\"marca-p\">Marca: KONG\u003c/div>\n    \u003cp>El juguete carísimo lo olvida en 5 minutos… este no, porque lleva premio dentro. Goma natural muy resistente: lo rellenas de premios o paté y se entretiene un buen rato.\u003c/p>\n    \u003cul class=\"puntos\">\u003cli>Goma natural resistente\u003c/li>\u003cli>Se rellena de premios o paté\u003c/li>\u003cli>Tallas de S a XXL en Amazon\u003c/li>\u003c/ul>\n    \u003ca class=\"ver\" href=\"https://www.amazon.es/dp/B0002AR15U?tag=5chollostech-21\" target=\"_blank\" rel=\"nofollow sponsored noopener\">Ver precio en Amazon →\u003c/a>\n    \u003ca class=\"video\" href=\"https://www.facebook.com/reel/1534102212160071\" target=\"_blank\" rel=\"noopener\">▶ Sale en este vídeo\u003c/a>\n  \u003c/div>\n\u003c/article>"},{"id":"chuckit","t":"Lanzador de pelotas Chuckit! Sport con pelota","e":"ca","g":["jugar","pasear"],"fav":true,"nav":true,"html":"\u003carticle class=\"card\" data-cat=\"Juguetes\" id=\"chuckit\">\n  \u003cdiv class=\"foto oficial\">\u003cimg src=\"img/oficial/chuckit.webp\" alt=\"Lanzador de pelotas Chuckit! Sport azul con pelota\" loading=\"lazy\" width=\"600\" height=\"750\">\u003cspan class=\"fav\">❤️ Favorito del canal\u003c/span>\u003c/div>\n  \u003cdiv class=\"txt\">\n    \u003cspan class=\"etq\">Para jugar contigo\u003c/span>\n    \u003ch3>Lanzador de pelotas Chuckit! Sport con pelota\u003c/h3>\n    \u003cdiv class=\"marca-p\">Marca: Chuckit!\u003c/div>\n    \u003cp>Lanza la pelota el doble de lejos y la recoges sin mancharte las manos de babas. El plan favorito de cualquier perro: jugar con su persona.\u003c/p>\n    \u003cul class=\"puntos\">\u003cli>Incluye una pelota\u003c/li>\u003cli>Recoge la pelota sin agacharte\u003c/li>\u003cli>El más vendido de su categoría\u003c/li>\u003c/ul>\n    \u003ca class=\"ver\" href=\"https://www.amazon.es/dp/B000PKWKMQ?tag=5chollostech-21\" target=\"_blank\" rel=\"nofollow sponsored noopener\">Ver precio en Amazon →\u003c/a>\n    \u003ca class=\"video\" href=\"https://www.facebook.com/reel/1330754705859091\" target=\"_blank\" rel=\"noopener\">▶ Sale en este vídeo\u003c/a>\n  \u003c/div>\n\u003c/article>"},{"id":"arnes","t":"Arnés Julius-K9 IDC Power","e":"am","g":["pasear"],"fav":false,"nav":true,"html":"\u003carticle class=\"card\" data-cat=\"Paseo y viaje\" id=\"arnes\">\n  \u003cdiv class=\"foto oficial\">\u003cimg src=\"img/oficial/julius.webp\" alt=\"Arnés Julius-K9 IDC Power rojo para perros\" loading=\"lazy\" width=\"600\" height=\"750\">\u003c/div>\n  \u003cdiv class=\"txt\">\n    \u003cspan class=\"etq\">El arnés de los profesionales\u003c/span>\n    \u003ch3>Arnés Julius-K9 IDC Power\u003c/h3>\n    \u003cdiv class=\"marca-p\">Marca: Julius-K9\u003c/div>\n    \u003cp>El arnés que usan adiestradores y perros de rescate: robusto, con asa para sujetarlo y tiras reflectantes. No aprieta el cuello aunque tire.\u003c/p>\n    \u003cul class=\"puntos\">\u003cli>Asa para sujetarlo al momento\u003c/li>\u003cli>Reflectante para la noche\u003c/li>\u003cli>Muchas tallas (elige la tuya en Amazon)\u003c/li>\u003c/ul>\n    \u003ca class=\"ver\" href=\"https://www.amazon.es/dp/B004IEJF82?tag=5chollostech-21\" target=\"_blank\" rel=\"nofollow sponsored noopener\">Ver precio en Amazon →\u003c/a>\n    \u003ca class=\"video\" href=\"https://www.facebook.com/reel/1798254801407149\" target=\"_blank\" rel=\"noopener\">▶ Sale en este vídeo\u003c/a>\n  \u003c/div>\n\u003c/article>"},{"id":"furminator","t":"Cepillo FURminator deShedding (perro grande, pelo corto)","e":"cam","g":["mimos"],"fav":false,"nav":true,"html":"\u003carticle class=\"card\" data-cat=\"Cuidado\" id=\"furminator\">\n  \u003cdiv class=\"foto oficial\">\u003cimg src=\"img/oficial/furminator.webp\" alt=\"Cepillo FURminator deShedding azul para perros\" loading=\"lazy\" width=\"600\" height=\"750\">\u003c/div>\n  \u003cdiv class=\"txt\">\n    \u003cspan class=\"etq\">Adiós al pelo en el sofá\u003c/span>\n    \u003ch3>Cepillo FURminator deShedding (perro grande, pelo corto)\u003c/h3>\n    \u003cdiv class=\"marca-p\">Marca: FURminator\u003c/div>\n    \u003cp>Quita el pelo muerto de debajo antes de que acabe en tu sofá y en tu ropa. Con un botón suelta todo el pelo recogido.\u003c/p>\n    \u003cul class=\"puntos\">\u003cli>Botón para soltar el pelo\u003c/li>\u003cli>Hay tallas y versión pelo largo\u003c/li>\u003cli>Uso 1-2 veces por semana\u003c/li>\u003c/ul>\n    \u003ca class=\"ver\" href=\"https://www.amazon.es/dp/B07NSL5MD8?tag=5chollostech-21\" target=\"_blank\" rel=\"nofollow sponsored noopener\">Ver precio en Amazon →\u003c/a>\n    \n  \u003c/div>\n\u003c/article>"},{"id":"champu","t":"Champú para perros Menforsan con avena","e":"cam","g":["mimos","pasear"],"fav":false,"nav":false,"html":"\u003carticle class=\"card\" data-cat=\"Cuidado\" id=\"champu\">\n  \u003cdiv class=\"foto oficial\">\u003cimg src=\"img/oficial/menforsan.webp\" alt=\"Champú para perros Menforsan con avena\" loading=\"lazy\" width=\"600\" height=\"750\">\u003c/div>\n  \u003cdiv class=\"txt\">\n    \u003cspan class=\"etq\">Piel sensible\u003c/span>\n    \u003ch3>Champú para perros Menforsan con avena\u003c/h3>\n    \u003cdiv class=\"marca-p\">Marca: Menforsan\u003c/div>\n    \u003cp>Champú suave para pieles secas o sensibles, para el día que le toca baño (aunque él diga que no 🛁).\u003c/p>\n    \u003cul class=\"puntos\">\u003cli>Con avena para piel sensible\u003c/li>\u003cli>300 ml\u003c/li>\u003cli>Se puede usar a menudo\u003c/li>\u003c/ul>\n    \u003ca class=\"ver\" href=\"https://www.amazon.es/dp/B073XQJ2LX?tag=5chollostech-21\" target=\"_blank\" rel=\"nofollow sponsored noopener\">Ver precio en Amazon →\u003c/a>\n    \u003ca class=\"video\" href=\"https://www.facebook.com/reel/1645570873924637\" target=\"_blank\" rel=\"noopener\">▶ Sale en este vídeo\u003c/a>\n  \u003c/div>\n\u003c/article>"}]</script>
+<script type="application/json" id="datos">[{"id":"secador","t":"Secador expulsador para perros Artero Sonic","e":"am","g":["pasear","mimos"],"fav":true,"nav":false,"html":"\u003carticle class=\"card\" data-cat=\"Cuidado\" id=\"secador\">\n  \u003cdiv class=\"foto oficial\">\u003cimg src=\"img/oficial/artero.webp\" alt=\"Secador expulsador para perros Artero Sonic de 1 motor\" loading=\"lazy\" width=\"600\" height=\"750\">\u003cspan class=\"fav\">❤️ Favorito del canal\u003c/span>\u003c/div>\n  \u003cdiv class=\"txt\">\n    \u003cspan class=\"etq\">Secado en minutos\u003c/span>\n    \u003ch3>Secador expulsador para perros Artero Sonic\u003c/h3>\n    \u003cdiv class=\"marca-p\">Marca: Artero\u003c/div>\n    \u003cp>El que usan en las peluquerías caninas: expulsa el agua y seca en minutos, sin que tu perro se quede húmedo horas (ni se sacuda en tu sofá 💦).\u003c/p>\n    \u003cul class=\"puntos\">\u003cli>Motor potente y ligero\u003c/li>\u003cli>Manguera con boquillas intercambiables\u003c/li>\u003cli>Para perros de pelo corto y largo\u003c/li>\u003c/ul>\n    \u003ca class=\"ver\" href=\"https://www.amazon.es/s?k=Artero%20Sonic%20secador%20expulsador%20perros&tag=5chollostech-21\" target=\"_blank\" rel=\"nofollow sponsored noopener\">Ver precio en Amazon →\u003csmall>Opiniones reales · envío rápido\u003c/small>\u003c/a>\n    \u003ca class=\"video\" href=\"https://www.facebook.com/reel/1645570873924637\" target=\"_blank\" rel=\"noopener\">▶ Sale en este vídeo\u003c/a>\n  \u003c/div>\n\u003c/article>"},{"id":"kong","t":"KONG Classic: juguete rellenable de premios","e":"cam","g":["jugar","comer"],"fav":true,"nav":true,"html":"\u003carticle class=\"card\" data-cat=\"Juguetes\" id=\"kong\">\n  \u003cdiv class=\"foto oficial\">\u003cimg src=\"img/oficial/kong.webp\" alt=\"Juguete KONG Classic rojo de goma\" loading=\"lazy\" width=\"600\" height=\"750\">\u003cspan class=\"fav\">❤️ Favorito del canal\u003c/span>\u003c/div>\n  \u003cdiv class=\"txt\">\n    \u003cspan class=\"etq\">El que sí le dura\u003c/span>\n    \u003ch3>KONG Classic: juguete rellenable de premios\u003c/h3>\n    \u003cdiv class=\"marca-p\">Marca: KONG\u003c/div>\n    \u003cp>El juguete carísimo lo olvida en 5 minutos… este no, porque lleva premio dentro. Goma natural muy resistente: lo rellenas de premios o paté y se entretiene un buen rato.\u003c/p>\n    \u003cul class=\"puntos\">\u003cli>Goma natural resistente\u003c/li>\u003cli>Se rellena de premios o paté\u003c/li>\u003cli>Tallas de S a XXL en Amazon\u003c/li>\u003c/ul>\n    \u003ca class=\"ver\" href=\"https://www.amazon.es/dp/B0002AR15U?tag=5chollostech-21\" target=\"_blank\" rel=\"nofollow sponsored noopener\">Ver precio en Amazon →\u003csmall>Opiniones reales · envío rápido\u003c/small>\u003c/a>\n    \u003ca class=\"video\" href=\"https://www.facebook.com/reel/1534102212160071\" target=\"_blank\" rel=\"noopener\">▶ Sale en este vídeo\u003c/a>\n  \u003c/div>\n\u003c/article>"},{"id":"chuckit","t":"Lanzador de pelotas Chuckit! Sport con pelota","e":"ca","g":["jugar","pasear"],"fav":true,"nav":true,"html":"\u003carticle class=\"card\" data-cat=\"Juguetes\" id=\"chuckit\">\n  \u003cdiv class=\"foto oficial\">\u003cimg src=\"img/oficial/chuckit.webp\" alt=\"Lanzador de pelotas Chuckit! Sport azul con pelota\" loading=\"lazy\" width=\"600\" height=\"750\">\u003cspan class=\"fav\">❤️ Favorito del canal\u003c/span>\u003c/div>\n  \u003cdiv class=\"txt\">\n    \u003cspan class=\"etq\">Para jugar contigo\u003c/span>\n    \u003ch3>Lanzador de pelotas Chuckit! Sport con pelota\u003c/h3>\n    \u003cdiv class=\"marca-p\">Marca: Chuckit!\u003c/div>\n    \u003cp>Lanza la pelota el doble de lejos y la recoges sin mancharte las manos de babas. El plan favorito de cualquier perro: jugar con su persona.\u003c/p>\n    \u003cul class=\"puntos\">\u003cli>Incluye una pelota\u003c/li>\u003cli>Recoge la pelota sin agacharte\u003c/li>\u003cli>El más vendido de su categoría\u003c/li>\u003c/ul>\n    \u003ca class=\"ver\" href=\"https://www.amazon.es/dp/B000PKWKMQ?tag=5chollostech-21\" target=\"_blank\" rel=\"nofollow sponsored noopener\">Ver precio en Amazon →\u003csmall>Opiniones reales · envío rápido\u003c/small>\u003c/a>\n    \u003ca class=\"video\" href=\"https://www.facebook.com/reel/1330754705859091\" target=\"_blank\" rel=\"noopener\">▶ Sale en este vídeo\u003c/a>\n  \u003c/div>\n\u003c/article>"},{"id":"arnes","t":"Arnés Julius-K9 IDC Power","e":"am","g":["pasear"],"fav":false,"nav":true,"html":"\u003carticle class=\"card\" data-cat=\"Paseo y viaje\" id=\"arnes\">\n  \u003cdiv class=\"foto oficial\">\u003cimg src=\"img/oficial/julius.webp\" alt=\"Arnés Julius-K9 IDC Power rojo para perros\" loading=\"lazy\" width=\"600\" height=\"750\">\u003c/div>\n  \u003cdiv class=\"txt\">\n    \u003cspan class=\"etq\">El arnés de los profesionales\u003c/span>\n    \u003ch3>Arnés Julius-K9 IDC Power\u003c/h3>\n    \u003cdiv class=\"marca-p\">Marca: Julius-K9\u003c/div>\n    \u003cp>El arnés que usan adiestradores y perros de rescate: robusto, con asa para sujetarlo y tiras reflectantes. No aprieta el cuello aunque tire.\u003c/p>\n    \u003cul class=\"puntos\">\u003cli>Asa para sujetarlo al momento\u003c/li>\u003cli>Reflectante para la noche\u003c/li>\u003cli>Muchas tallas (elige la tuya en Amazon)\u003c/li>\u003c/ul>\n    \u003ca class=\"ver\" href=\"https://www.amazon.es/dp/B004IEJF82?tag=5chollostech-21\" target=\"_blank\" rel=\"nofollow sponsored noopener\">Ver precio en Amazon →\u003csmall>Opiniones reales · envío rápido\u003c/small>\u003c/a>\n    \u003ca class=\"video\" href=\"https://www.facebook.com/reel/1798254801407149\" target=\"_blank\" rel=\"noopener\">▶ Sale en este vídeo\u003c/a>\n  \u003c/div>\n\u003c/article>"},{"id":"furminator","t":"Cepillo FURminator deShedding (perro grande, pelo corto)","e":"cam","g":["mimos"],"fav":false,"nav":true,"html":"\u003carticle class=\"card\" data-cat=\"Cuidado\" id=\"furminator\">\n  \u003cdiv class=\"foto oficial\">\u003cimg src=\"img/oficial/furminator.webp\" alt=\"Cepillo FURminator deShedding azul para perros\" loading=\"lazy\" width=\"600\" height=\"750\">\u003c/div>\n  \u003cdiv class=\"txt\">\n    \u003cspan class=\"etq\">Adiós al pelo en el sofá\u003c/span>\n    \u003ch3>Cepillo FURminator deShedding (perro grande, pelo corto)\u003c/h3>\n    \u003cdiv class=\"marca-p\">Marca: FURminator\u003c/div>\n    \u003cp>Quita el pelo muerto de debajo antes de que acabe en tu sofá y en tu ropa. Con un botón suelta todo el pelo recogido.\u003c/p>\n    \u003cul class=\"puntos\">\u003cli>Botón para soltar el pelo\u003c/li>\u003cli>Hay tallas y versión pelo largo\u003c/li>\u003cli>Uso 1-2 veces por semana\u003c/li>\u003c/ul>\n    \u003ca class=\"ver\" href=\"https://www.amazon.es/dp/B07NSL5MD8?tag=5chollostech-21\" target=\"_blank\" rel=\"nofollow sponsored noopener\">Ver precio en Amazon →\u003csmall>Opiniones reales · envío rápido\u003c/small>\u003c/a>\n    \n  \u003c/div>\n\u003c/article>"},{"id":"champu","t":"Champú para perros Menforsan con avena","e":"cam","g":["mimos","pasear"],"fav":false,"nav":false,"html":"\u003carticle class=\"card\" data-cat=\"Cuidado\" id=\"champu\">\n  \u003cdiv class=\"foto oficial\">\u003cimg src=\"img/oficial/menforsan.webp\" alt=\"Champú para perros Menforsan con avena\" loading=\"lazy\" width=\"600\" height=\"750\">\u003c/div>\n  \u003cdiv class=\"txt\">\n    \u003cspan class=\"etq\">Piel sensible\u003c/span>\n    \u003ch3>Champú para perros Menforsan con avena\u003c/h3>\n    \u003cdiv class=\"marca-p\">Marca: Menforsan\u003c/div>\n    \u003cp>Champú suave para pieles secas o sensibles, para el día que le toca baño (aunque él diga que no 🛁).\u003c/p>\n    \u003cul class=\"puntos\">\u003cli>Con avena para piel sensible\u003c/li>\u003cli>300 ml\u003c/li>\u003cli>Se puede usar a menudo\u003c/li>\u003c/ul>\n    \u003ca class=\"ver\" href=\"https://www.amazon.es/dp/B073XQJ2LX?tag=5chollostech-21\" target=\"_blank\" rel=\"nofollow sponsored noopener\">Ver precio en Amazon →\u003csmall>Opiniones reales · envío rápido\u003c/small>\u003c/a>\n    \u003ca class=\"video\" href=\"https://www.facebook.com/reel/1645570873924637\" target=\"_blank\" rel=\"noopener\">▶ Sale en este vídeo\u003c/a>\n  \u003c/div>\n\u003c/article>"}]</script>
 <!--/DATOS-->
 <script>
 const TAG = "5chollostech-21";
